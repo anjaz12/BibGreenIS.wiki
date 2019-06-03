@@ -46,7 +46,18 @@ Number of multiple lines                  0              0
   -   green_information_system (256) and green_is (61) has to be combined into green_is (look procedure below)
   -   green_information_communication_technology (28), green_icts (3) and green_ict (205) has to be combined into green_ict   (in the WK network are also three phrases 'green_itis' and I'll not combine them with green_is) 
   -   information_system (689) and green_is (61) has to be combined into 'is'
-________________________________________________________   
+* Inspect vertex ID's in the WK network (click on the magnifying glass at the Network section and write the vertex name):   
+   -   green_information_system is vetex 332072   
+   -   green_is is vertex 332346   
+   -   green_information_communication_technologysystem is vertex 334567   
+   -   green_ict is vertex 333269
+   -   green_icts is vertex 336021   
+* For each pair of vertices you would like to join, do the following:
+   -   Cluster - Create Empty Cluster
+   -   Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write first number 332072 and then 332346.
+   -   
+
+_____________________________________________________   
 * Rename vertices: 
 information_technology (463) to "IT"
 sustainable_information_system to "sustainable IS"  (NOTE: Think if this phrase should be divided into two parts.)
