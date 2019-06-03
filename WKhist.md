@@ -21,4 +21,23 @@ Average Degree = 1.39831585
 * Create 1-mode network to obtain frequencies of keywords: 
   -   Network - > 2-Mode Network -> 2-Mode to 1-Mode -> Include Loops   
   -   Network - > 2-Mode Network -> 2-Mode to 1-Mode -> Columns
-
+* Network -> Info -> General
+```==============================================================================
+2. Network from COLS in affiliation network N1 (13644)
+==============================================================================
+Number of vertices (n): 13644
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0         592461
+Number of lines with value#1              0         293458
+----------------------------------------------------------
+Total number of lines                     0         885919
+----------------------------------------------------------
+Number of loops                           0          13644
+Number of multiple lines                  0              0
+----------------------------------------------------------
+```
+* Network -> Vector -> Get loops   
+* Save vector of loops (File -> Vector -> Save [WK_loopsK.clu] and examine in Excel which vertices should be combined   
+*
