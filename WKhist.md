@@ -47,15 +47,76 @@ Number of multiple lines                  0              0
   -   green_information_communication_technology (28), green_icts (3) and green_ict (205) has to be combined into green_ict   (in the WK network are also three phrases 'green_itis' and I'll not combine them with green_is) 
   -   information_system (689) and green_is (61) has to be combined into 'is'
 * Inspect vertex ID's in the WK network (click on the magnifying glass at the Network section and write the vertex name):   
-   -   green_information_system is vetex 332072   
+   -   green_information_system is vertex 332072   
    -   green_is is vertex 332346   
-   -   green_information_communication_technologysystem is vertex 334567   
-   -   green_ict is vertex 333269
-   -   green_icts is vertex 336021   
-* For each pair of vertices you would like to join, do the following:
    -   Cluster - Create Empty Cluster
-   -   Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write first number 332072 and then 332346.
-   -   
+   -   Open CLuster - Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write the first number 332072 and then 332346.
+   -  Cluster -> Make partition [dimention - number of works and keywords together - 345693]
+   -  Partition -> Info
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    345691   99.9994    345691   99.9994 AKEMU_O(2016)53:846
+         1         2    0.0006    345693  100.0000 green_information_system
+```
+   -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
+   - Network -> Info General
+```
+==============================================================================
+Info on 2-Mode Network 3. Shrinking N1 according to C2 [1,0] (345692)
+==============================================================================
+Number of vertices (n): 345692
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         241561              0
+Number of lines with value#1             39              0
+----------------------------------------------------------
+Total number of lines                241600              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              33511              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=332048, Cols=13644
+
+```
+* REPEAT the above procedure for all vertices you want to join
+* Inspect vertex ID's in the 'new' network (one vertex less from WK) (click on the magnifying glass at the Network section and write the vertex name):   
+   -   green_information_system is vertex 332072   
+   -   green_is is vertex 332346   
+   -   Cluster - Create Empty Cluster
+   -   Open CLuster - Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write the first number 332072 and then 332346.
+   -  Cluster -> Make partition [dimention - number of works and keywords together - 345693]
+   -  Partition -> Info
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    345691   99.9994    345691   99.9994 AKEMU_O(2016)53:846
+         1         2    0.0006    345693  100.0000 green_information_system
+```
+   -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
+   - Network -> Info General
+```
+==============================================================================
+Info on 2-Mode Network 3. Shrinking N1 according to C2 [1,0] (345692)
+==============================================================================
+Number of vertices (n): 345692
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         241561              0
+Number of lines with value#1             39              0
+----------------------------------------------------------
+Total number of lines                241600              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              33511              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=332048, Cols=13644
+
+```
 
 _____________________________________________________   
 * Rename vertices: 
