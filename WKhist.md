@@ -1,3 +1,4 @@
+## Calculate the frequencies of  keywords
 * Read WK network   
 * Network -> Info-> General   
 ```
@@ -38,7 +39,6 @@ Number of loops                           0          13644
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 ```
-*
 * Network -> Vector -> Get loops   
 * Save vector of loops (File -> Vector -> Save [WK_loopsK.clu] and examine in Excel (copy to Excel from Textpad) which vertices should be combined   
 * Save Network of keywords (File -> Network -> Save [WK_1modeK_withLoops.net] that we will have the names of vertices (keywords). Copy the names of keywords in the left column in Excel beside the frequencies obtained in vector (previous step)   
@@ -46,39 +46,64 @@ Number of multiple lines                  0              0
   -   green_information_system (256) and green_is (61) has to be combined into green_is (look procedure below)
   -   green_information_communication_technology (28), green_icts (3) and green_ict (205) has to be combined into green_ict   (in the WK network are also three phrases 'green_itis' and I'll not combine them with green_is) 
   -   information_system (689) and green_is (61) has to be combined into 'is'
-* Inspect vertex ID's in the WK network (click on the magnifying glass at the Network section and write the vertex name):   
-   -   green_information_system is vertex 332072   
-   -   green_is is vertex 332346   
-   -   Cluster - Create Empty Cluster
-   -   Open CLuster - Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write the first number 332072 and then 332346.
-   -  Cluster -> Make partition [dimention - number of works and keywords together - 345693]
-   -  Partition -> Info
-```
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         0    345691   99.9994    345691   99.9994 AKEMU_O(2016)53:846
-         1         2    0.0006    345693  100.0000 green_information_system
-```
-   -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
-   - Network -> Info General
+
+## To combine the vertices with short and long names do the following:
+* Transpose the network (Network -> 2-Mode Network -> Transpose 2-Mode
+* Network -> Info 
 ```
 ==============================================================================
-Info on 2-Mode Network 3. Shrinking N1 according to C2 [1,0] (345692)
+Info on 2-Mode Network 4. Transpose of N1 [2-Mode] (345693)
 ==============================================================================
-Number of vertices (n): 345692
+Number of vertices (n): 345693
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1         241561              0
-Number of lines with value#1             39              0
-----------------------------------------------------------
-Total number of lines                241600              0
+Total number of lines                241694              0
 ----------------------------------------------------------
 Number of loops                           0              0
-Number of multiple lines              33511              0
+Number of multiple lines              33605              0
 ----------------------------------------------------------
+2-Mode Network: Rows=13644, Cols=332049
+```
+* Inspect vertex ID's in the WK network (click on the magnifying glass at the Network section and write the vertex name):   
+   -   green_information_system is vertex 58  
+   -   green_is is vertex 297  
+   -   Cluster - Create Empty Cluster
+   -   Open Cluster - Click on the magnifying glass at Cluster section and click on 'Add new vertex'. Write the first number 332072 and then 332346.
+   -  Cluster -> Make partition [dimention = number of  keywords  - 13644]
+   -  Partition -> Info
+```
+Frequency distribution of cluster values:
 
-2-Mode Network: Rows=332048, Cols=13644
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     13642   99.9853     13642   99.9853         1
+         1         2    0.0147     13644  100.0000        23
+ -------------------------------
+```
+ -   Partition- > Create Constant Partition [dimension = 332049; constant = 0]   
+ -   Put Constant partition (size 13644) From Cluster as 1st and Constant Partition (size 332049) - as 2nd
+ -   Partitions -> Fuse partitions
+ -   Info Partition
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     13642    3.9463     13642    3.9463 impression
+         1         2    0.0006     13644    3.9469 green_information_system
+         2    332049   96.0531    345693  100.0000 AKEMU_O(2016)53:846
+ ----------------------------------------------------------------
+```
+ -   Partition -> Binarize partition [1]
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    345691   99.9994    345691   99.9994 impression
+         1         2    0.0006    345693  100.0000 green_information_system
+ ----------------------------------------------------------------
+```
+ -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
+   - Network -> Info General
+```
 
 ```
 * REPEAT the above procedure for all vertices you want to join
@@ -96,10 +121,11 @@ Number of multiple lines              33511              0
          1         2    0.0006    345693  100.0000 green_information_system
 ```
    -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
+   - Nwtwork -> 2-Mode Network -> Transpose 2-Mode Network
    - Network -> Info General
 ```
 ==============================================================================
-Info on 2-Mode Network 3. Shrinking N1 according to C2 [1,0] (345692)
+Info on 2-Mode Network 6. Transpose of N5 [2-Mode] (345692)
 ==============================================================================
 Number of vertices (n): 345692
 ----------------------------------------------------------
@@ -114,8 +140,7 @@ Number of loops                           0              0
 Number of multiple lines              33511              0
 ----------------------------------------------------------
 
-2-Mode Network: Rows=332048, Cols=13644
-
+2-Mode Network: Rows=332049, Cols=13643
 ```
 
 _____________________________________________________   
