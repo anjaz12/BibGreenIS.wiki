@@ -209,8 +209,4 @@ Number of multiple lines              33467              0
 ```
 * Network -> Save Network [WK_combinedVertices1.net]
 
-_____________________________________________________   
-* Rename vertices: 
-information_technology (463) to "IT"
-sustainable_information_system to "sustainable IS"  (NOTE: Think if this phrase should be divided into two parts.)
 
