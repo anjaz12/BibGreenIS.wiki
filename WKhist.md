@@ -102,26 +102,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
 ```
  -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
-   - Network -> Info General
-```
-
-```
-* REPEAT the above procedure for all vertices you want to join
-* Inspect vertex ID's in the 'new' network (one vertex less from WK) (click on the magnifying glass at the Network section and write the vertex name):   
-   -   green_information_system is vertex 332072   
-   -   green_is is vertex 332346   
-   -   Cluster - Create Empty Cluster
-   -   Open CLuster - Click on the magnifying glass at Cluster section and click on 'Add new vertex. Write the first number 332072 and then 332346.
-   -  Cluster -> Make partition [dimention - number of works and keywords together - 345693]
-   -  Partition -> Info
-```
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         0    345691   99.9994    345691   99.9994 AKEMU_O(2016)53:846
-         1         2    0.0006    345693  100.0000 green_information_system
-```
-   -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
-   - Nwtwork -> 2-Mode Network -> Transpose 2-Mode Network
+   - Network -> 2-Mode Network -> Transpose 2-Mode 
    - Network -> Info General
 ```
 ==============================================================================
@@ -142,6 +123,91 @@ Number of multiple lines              33511              0
 
 2-Mode Network: Rows=332049, Cols=13643
 ```
+
+______________________________________________________________________________________________   
+
+* Select the untransposed network of keywords x works (with one combined vertex)
+* Inspect vertex ID's in the WK network (click on the magnifying glass at the Network section and write the vertex name):   
+   -   green_information_commnunication_technology is vertex 2517   
+   -   green_ict is vertex 1219 
+   -   green_icts is vertex 3971    
+   -   Cluster - Create Empty Cluster
+   -   Open Cluster - Click on the magnifying glass at Cluster section and click on 'Add new vertex'. Write the first number 2517, then 1219 and  3971.
+   -  Cluster -> Make partition [dimention = number of  keywords  - 13643]
+   -  Partition -> Info
+```
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     13640   99.9780     13640   99.9780         1
+         1         3    0.0220     13643  100.0000      1219
+ -------------------------------
+```
+ -   Partition- > Create Constant Partition [dimension = 332049; constant = 0]   
+ -   Put Constant partition (size 13643) From Cluster as 1st and Constant Partition (size 332049) - as 2nd
+ -   Partitions -> Fuse partitions
+ -   Info Partition
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     13640    3.9457     13640    3.9457 #green_information_system
+         1         3    0.0009     13643    3.9466 green_ict
+         2    332049   96.0534    345692  100.0000 AKEMU_O(2016)53:846
+ ----------------------------------------------------------------
+```
+ -   Partition -> Binarize partition [1]
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    345689   99.9991    345689   99.9991 #green_information_system
+         1         3    0.0009    345692  100.0000 green_ict
+ ----------------------------------------------------------------
+```
+ -   Operations -> Network + Partition - > Shrink Network [Minimal number of lines between clusters: [1], Cluster that will not be shrunk: [0]
+   - Network -> 2-Mode Network -> Transpose 2-Mode 
+   - Network -> Info General
+```
+==============================================================================
+Info on 2-Mode Network 7. Shrinking N5 according to C14 [1,0] (345690)
+==============================================================================
+Number of vertices (n): 345690
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         241487              0
+Number of lines with value#1             66              0
+----------------------------------------------------------
+Total number of lines                241553              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              33467              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=13641, Cols=332049
+```
+* Network -> 2-Mode Network -> Transpose 2-Mode
+* Network -> Info -> General   
+```
+==============================================================================
+Info on 2-Mode Network 8. Transpose of N7 [2-Mode] (345690)
+==============================================================================
+Number of vertices (n): 345690
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         241487              0
+Number of lines with value#1             66              0
+----------------------------------------------------------
+Total number of lines                241553              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              33467              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=332049, Cols=13641
+```
+* Network -> Save Network [WK_combinedVertices1.net]
 
 _____________________________________________________   
 * Rename vertices: 
