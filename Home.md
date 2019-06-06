@@ -6,6 +6,7 @@
 [[Reducing the networks to hits|NetsR]]   
 
 ## Collection of networks
+[[Nets|Nets]]
 
 ## Analyses
 [[WKhits|WKhist]]
