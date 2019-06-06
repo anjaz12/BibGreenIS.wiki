@@ -92,8 +92,48 @@ Frequency distribution of cluster values:
          0     13642   87.6003     13642   87.6003 #green_it
          1      1931   12.3997     15573  100.0000 DAVIDSON_E(2011):421
 ```
+   -   Network -> Create Partition -> Degree -> Indegree
+   -   Partition -> Binarize [1-*]
+   -   Select on the two binarized partition as first and second partition
+   -   Partitions - > Max of 2 partitions (First, Second)
+   -   Partition -> Info
+``` 
+==============================================================================
+27. Max of C24 and C26 (15573)
+==============================================================================
+Dimension: 15573
+The lowest value:  0
+The highest value: 1
 
+Frequency distribution of cluster values:
 
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      9616   61.7479      9616   61.7479 loa
+         1      5957   38.2521     15573  100.0000 DAVIDSON_E(2011):421
+ ----------------------------------------------------------------
+       Sum     15573  100.0000
+```
+   -    Operations -> Network + Partition -> Extract Network -> SubNetwork  Induced by Union of Selected Clusters [Selected clusters: 1]
+   -  Info -> Network -> General
+```
+==============================================================================
+Info on 2-Mode Network 13. Extracting N12 according to C27 [1] (5957)
+==============================================================================
+Number of vertices (n): 5957
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1          39563              0
+Number of lines with value#1            254              0
+----------------------------------------------------------
+Total number of lines                 39817              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              12771              0
+----------------------------------------------------------
+2-Mode Network: Rows=1931, Cols=4026
+```
+* Network -> Save [WK_combinedVertices_hits.net]
 
-* Network -> Save [WK_combinedVertices1_hits1.net]
 
