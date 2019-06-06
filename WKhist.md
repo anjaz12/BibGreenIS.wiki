@@ -44,8 +44,7 @@ Number of multiple lines                  0              0
 * Obtained results (keyword (frequency)):   
   -   green_information_system (257) and green_is (441) has to be combined into green_is (look procedure below)
   -   green_information_technology (463) and green_it (971) has to be combined into green_ii (look procedure below)
-  -   green_information_communication_technology (28), green_icts (3) and green_ict (207) has to be combined into green_ict   (in the WK network are also three phrases 'green_itis' and I'll not combine them with green_is) 
-  -   information_system (689) and is (61) has to be combined into 'is'
+  -   green_information_communication_technology (28), green_icts (3) and green_ict (207) has to be combined into 
 
 ## To combine the vertices with short and long names do the following:
 * Transpose the network WK (Network -> 2-Mode Network -> Transpose 2-Mode
@@ -176,6 +175,7 @@ Frequency distribution of cluster values:
          0     13642   99.9780     13642   99.9780         1
          1         3    0.0220     13645  100.0000      1219
  ----------------------------------------------------------------
+```
  -   Partition- > Create Constant Partition [dimension = 332049; constant = 0]   (Or take such partiton generated in previous steps) 
  -   Put Constant partition (size 13645) From Cluster as 1st and Constant Partition (size 332049) - as 2nd
  -   Partitions -> Fuse partitions
