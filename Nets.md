@@ -20,7 +20,7 @@ WJ_hits
 WA_hits 	                
 ```
 # Simplified networks
-* WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WH_combinedVertice_hits.net)   
+* WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WK_combinedVertice_hits.net)   
 
 # Transformed networks to 1-mode
  
