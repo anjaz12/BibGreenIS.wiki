@@ -2,7 +2,7 @@
 
 
 ## Data preparation
-[[Combine vertices with long and short names|WKhist]]   
+[[Combine vertices with long and short names|Keywords_longShort]]   
 [[Reducing the networks to hits|NetsR]]   
 
 ## Collection of networks
