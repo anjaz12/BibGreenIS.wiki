@@ -9,6 +9,7 @@
 [[Nets|Nets]]
 
 ## Analyses
-[[WKhits|WKhist]]
-
+[[WKhits|WKhits]]
+[[WJhits|WJhits]]
+[[WAhits|WAhits]]
 ## Results
