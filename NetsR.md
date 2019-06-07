@@ -245,7 +245,8 @@ Frequency distribution of cluster values:
          0     26806   93.2804     26806   93.2804 *****
          1      1931    6.7196     28737  100.0000 DAVIDSON_E(2011):421
 ```
-   -   Network -> Create Partition -> Degree -> Indegree
+
+   *   Network -> Create Partition -> Degree -> Indegree
    -   Partition -> Binarize [1-*]
    -   Select on the two binarized partition as first and second partition
    -   Partitions - > Max of 2 partitions (First, Second)
