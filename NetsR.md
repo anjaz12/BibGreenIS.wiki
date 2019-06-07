@@ -1,4 +1,5 @@
 ## Reduce networks to hits 
+### WK
 * File -> Network - Read  WK_combinedVerices.net
 * File -> Partition -> Read DC.clu
 * Partition -> Info
@@ -137,3 +138,149 @@ Number of multiple lines              12771              0
 * Network -> Save [WK_combinedVertices_hits.net]
 
 
+### WJ
+* File -> Network - Read  WJ.net
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 24. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\WJ.net [2-Mode] (358855)
+==============================================================================
+Number of vertices (n): 358855
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                335993              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines               3534              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=332049, Cols=26806
+```
+* File -> Partition -> Read DC.clu
+* Partition -> Info
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    320588   96.5484    320588   96.5484         1
+         1      1499    0.4514    322087   96.9998       133
+         2      9530    2.8701    331617   99.8699       222
+         3       432    0.1301    332049  100.0000        36
+```
+* Partition -> Create Constant Partition [Dimensionr: 26806 (number of keywords), Constant: 5]
+* Select DC partition as first, Constant Partition (size: 13642) as second
+* Partitions -> Fuse Partitions
+* Partitions -> Info -> General
+```
+==============================================================================
+38. Fusion of C37 and C36 (358855)
+==============================================================================
+Dimension: 358855
+The lowest value:  0
+The highest value: 5
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    320588   89.3364    320588   89.3364 AKEMU_O(2016)53:846
+         1      1499    0.4177    322087   89.7541 WATSON_R(2010)34:23
+         2      9530    2.6557    331617   92.4097 AMASYALI_K(2018)81:1192
+         3       432    0.1204    332049   92.5301 DAVIDSON_E(2011):421
+         5     26806    7.4699    358855  100.0000 *****
+ ----------------------------------------------------------------
+```
+* We need clusters 1, 3 (hits = obtained original from WoS withouth citing articles) and 5 - journals
+* Operations -> Network + Partition -> Extract Network -> SubNetwork  Induced by Union of Selected Clusters [Selected clusters: 1, 3 ,5] [New Network: Yes]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 25. Extracting N24 according to C38 [1,3,5] (28737)
+==============================================================================
+Number of vertices (n): 28737
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  2995              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines               1012              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=26806
+```
+* Network -> 2-Mode networks -> Partition into 2 modes
+* Partition -> Info
+```
+==============================================================================
+40. 2-Mode partition of N25 (28737)
+==============================================================================
+Dimension: 28737
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      1931    6.7196      1931    6.7196 DAVIDSON_E(2011):421
+         2     26806   93.2804     28737  100.0000 *****
+ ----------------------------------------------------------------
+```
+* To delete the journals which are not connected to hits, do the following:
+   -   Partition -> Binarise partition [1]
+   -   Partiton -> Info
+```
+==============================================================================
+41. Binarized C40 [1] (28737)
+==============================================================================
+Dimension: 28737
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     26806   93.2804     26806   93.2804 *****
+         1      1931    6.7196     28737  100.0000 DAVIDSON_E(2011):421
+```
+   -   Network -> Create Partition -> Degree -> Indegree
+   -   Partition -> Binarize [1-*]
+   -   Select on the two binarized partition as first and second partition
+   -   Partitions - > Max of 2 partitions (First, Second)
+   -   Partition -> Info
+``` 
+==============================================================================
+45. Max of C44 and C41 (28737)
+==============================================================================
+Dimension: 28737
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     26137   90.9524     26137   90.9524 J MANAGE STUD
+         1      2600    9.0476     28737  100.0000 DAVIDSON_E(2011):421
+```
+   -    Operations -> Network + Partition -> Extract Network -> SubNetwork  Induced by Union of Selected Clusters [Selected clusters: 1]
+   -  Info -> Network -> General
+```
+==============================================================================
+Info on 2-Mode Network 27. Extracting N25 according to C45 [1-*] (2600)
+==============================================================================
+Number of vertices (n): 2600
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  2995              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines               1012              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=669
+```
+* Network -> Save [WJ_combinedVertices_hits.net]
