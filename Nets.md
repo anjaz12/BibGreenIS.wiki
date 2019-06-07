@@ -19,6 +19,8 @@ WK_combinedVertices_hits 	1931	        4026	        1329542			27046
 WJ_hits	                      
 WA_hits 	                
 ```
+# Simplified networks
+* WH_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WH_combinedVertice_hits.net)
 # Transformed networks to 1-mode
  
 # Multiplied networks  
