@@ -284,7 +284,7 @@ Number of multiple lines               1012              0
 
 2-Mode Network: Rows=1931, Cols=669
 ```
-* Network -> Save [WJ_combinedVertices_hits.net]
+* Network -> Save [WJ_hits.net]
 
 
 
@@ -429,4 +429,51 @@ Number of multiple lines               2589              0
 
 2-Mode Network: Rows=1931, Cols=4342
 ```
-   10. Network -> Save [WA_combinedVertices_hits.net]
+   10. Network -> Save [WA_hits.net]
+
+
+### Cite
+
+* File -> Network - Read  Cite.net
+* Network -> Info -> General
+```
+==============================================================================
+31. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Cite.net (332049)
+==============================================================================
+Number of vertices (n): 332049
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                530198              0
+----------------------------------------------------------
+Number of loops                          32              0
+Number of multiple lines               2490              0
+----------------------------------------------------------
+```
+* File -> Partition -> Read DC.clu
+* Partition -> Info
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    320588   96.5484    320588   96.5484         1
+         1      1499    0.4514    322087   96.9998       133
+         2      9530    2.8701    331617   99.8699       222
+         3       432    0.1301    332049  100.0000        36
+```
+   -    Operations -> Network + Partition -> Extract Network -> SubNetwork  Induced by Union of Selected Clusters [New network: yes] [Selected clusters: 1, 3 ]
+   -  Info -> Network -> General
+```
+==============================================================================
+32. Extracting N31 according to C37 [1,3] (1931)
+==============================================================================
+Number of vertices (n): 1931
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  1987              0
+----------------------------------------------------------
+Number of loops                          13              0
+Number of multiple lines                  4              0
+----------------------------------------------------------
+```
+* Network -> Save [Cite_hits.net]
