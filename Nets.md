@@ -23,6 +23,7 @@ WA_hits
 * WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WK_combinedVertice_hits.net)   
 
 # Transformed networks to 1-mode
+* KKc (clean network of Keywords without loops)
  
 # Multiplied networks  
 
