@@ -10,13 +10,13 @@ Number of vertices (n): 5957
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1          39563              0
+Number of lines with value=1          39554              0
 Number of lines with value#1            254              0
 ----------------------------------------------------------
-Total number of lines                 39817              0
+Total number of lines                 39808              0
 ----------------------------------------------------------
 Number of loops                           0              0
-Number of multiple lines              12771              0
+Number of multiple lines              12764              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=1931, Cols=4026
@@ -25,39 +25,42 @@ Number of multiple lines              12771              0
 * Network -> Info -> General
 ```
 ==============================================================================
-Info on 2-Mode Network 2. All line values of N1 set to 1 (5957)
+Info on 2-Mode Network 20. All line values of N19 set to 1 (5957)
 ==============================================================================
 Number of vertices (n): 5957
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                 39817              0
+Total number of lines                 39808              0
 ----------------------------------------------------------
 Number of loops                           0              0
-Number of multiple lines              12771              0
+Number of multiple lines              12764              0
 ----------------------------------------------------------
+
 2-Mode Network: Rows=1931, Cols=4026
 ```
 * Network -> Create New Network -> Transform -> Remove ->Multiple Lines -> Single line
 ```
 ==============================================================================
-Info on 2-Mode Network 3. Simplification (Single Line) of N2 (5957)
+Info on 2-Mode Network 21. Simplification (Single Line) of N20 (5957)
 ==============================================================================
 Number of vertices (n): 5957
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                 27046              0
+Total number of lines                 27044              0
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=4026
 ```
 * Network -> 2-Mode Network -> Partition into 2 Modes
 * Partition -> Info
 ```
 ==============================================================================
-1. 2-Mode partition of N3 (5957)
+44. 2-Mode partition of N21 (5957)
 ==============================================================================
 Dimension: 5957
 The lowest value:  1
@@ -75,7 +78,7 @@ Frequency distribution of cluster values:
 * In WK_combinedVertice_hits_Simplified network now we have:
 ```
 	N nodes N arcs 
-Net	5957	27046
+Net	5957	27044
 # W	1931 
 # K	4026
 ```
@@ -84,7 +87,7 @@ Net	5957	27046
 * Vector -> Info [+100]
 ```
 ==============================================================================
-1. Input Degree of N3 (5957)
+2. Input Degree of N21 (5957)
 ==============================================================================
 Dimension: 5957
 The lowest value:                         0.0000
@@ -96,7 +99,7 @@ Highest values:
 --------------------------------------------------------
          1      1984                    651.0000   energy
          2      2600                    486.0000   green_computing
-         3      2198                    423.0000   green
+         3      2198                    420.0000   green
          4      1941                    378.0000   management
          5      1950                    371.0000   environmental
          6      1932                    351.0000   #green_it
@@ -136,7 +139,7 @@ Highest values:
         40      1966                     96.0000   framework
         41      2086                     92.0000   impact
         42      1999                     90.0000   machine
-        43      1934                     87.0000   #green_information_system
+        43      1934                     88.0000   #green_information_system
         44      2069                     86.0000   optimization
         45      3116                     84.0000   scheduling
         46      2194                     84.0000   process
@@ -195,16 +198,15 @@ Highest values:
         99      2396                     42.0000   industry
        100      2215                     42.0000   eco
 --------------------------------------------------------
-Sum (all values):                     27046.0000
 ```
-* Vector -> Save [WK_combinedVertices_hits_indegree.vec]
+* Vector -> Save [WK_combinedVertices_hits_indegree.vec]  
 
 ## Outdegree (number of different keywords in a paper)
 * Network -> Create Cector -> Centrality -> Degree -> Output
 * Vector -> Info [+100]
 ```
 ==============================================================================
-3. Output Degree of N3 (5957)
+3. Output Degree of N21 (5957)
 ==============================================================================
 Dimension: 5957
 The lowest value:                         0.0000
@@ -315,37 +317,36 @@ Highest values:
         99        16                     27.0000   DALVI-ES_M(2017)117:582
        100      1068                     27.0000   YUAN_H(2018)15:1138
 --------------------------------------------------------
-Sum (all values):                     27046.0000
-
 ```
 * Vector -> Save [WK_combinedVertices_hits_outdegree.vec]
 
 # KK network   (the below procedure is the same as multiplying t(WK)*WK network and transforming bidirected arcs to edges)
+* Network -> Read [WK_combinedVertices_hits_Simplified.net]
 * Network -> 2-mode Network -> 2-Mode to 1-Mode -> Include Loops (first we have to select that we would like to have also loops)
 * Network -> 2-mode Network -> 2-Mode to 1-Mode -> Columns
 * Network -> Info -> General
 ```
 ==============================================================================
-12. Network from COLS in affiliation network N3 (4026)
+22. Network from COLS in affiliation network N21 (4026)
 ==============================================================================
 Number of vertices (n): 4026
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1              0         100889
-Number of lines with value#1              0          28891
+Number of lines with value=1              0         100895
+Number of lines with value#1              0          28886
 ----------------------------------------------------------
-Total number of lines                     0         129780
+Total number of lines                     0         129781
 ----------------------------------------------------------
 Number of loops                           0           4026
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 ```
 * Network -> Create Vector -> Get Loops  (this counts the number of occurrences of a keyword in papers)
-* Vector -> Info [+50]    (ofcourse, we get the same results as above for indegree ok WK)
+* Vector -> Info [+50]    (of course, we get the same results as above for indegree ok WK)
 ```
 ==============================================================================
-4. Loops from N9 (4026)
+4. Loops from N22 (4026)
 ==============================================================================
 Dimension: 4026
 The lowest value:                         1.0000
@@ -357,7 +358,7 @@ Highest values:
 --------------------------------------------------------
          1        53                    651.0000   energy
          2       669                    486.0000   green_computing
-         3       267                    423.0000   green
+         3       267                    420.0000   green
          4        10                    378.0000   management
          5        19                    371.0000   environmental
          6         1                    351.0000   #green_it
@@ -397,7 +398,7 @@ Highest values:
         40        35                     96.0000   framework
         41       155                     92.0000   impact
         42        68                     90.0000   machine
-        43         3                     87.0000   #green_information_system
+        43         3                     88.0000   #green_information_system
         44       138                     86.0000   optimization
         45      1185                     84.0000   scheduling
         46       263                     84.0000   process
@@ -405,14 +406,16 @@ Highest values:
         48       106                     81.0000   strategy
         49       364                     78.0000   communication
         50       164                     78.0000   architecture
+--------------------------------------------------------
 ```
 * Network -> Create New Network -> Transform -> Remove Loops
 * Network -> Save [KKc.net] (clean network of Keywords without loops)
 
-## Analyze the KKC network
+## Analyze the KKc network
 * Network -> Info -> Line Values [#20]
 
+# HAS TO BE CORRECTED FROM THERE ON
 # KKnorm 
 * File -> Network -> Read [WK_combinedVertice_hits_Simplified.net]
-* Macro -> Play -> [select the macro in the folder] norm2.mcr (70792)  (Note: The macro is not in the Pajek files, Vlado prepared it. It is for normalization...)
-Normalized network Transpose 2-mode
+* Macro -> Play -> [select the macro in the folder] norm2.mcr (1931  (= size of rows (works))  (Note: The macro is not originally in the Pajek files, Vlado prepared it. It is for normalization...)
+* Normalized network Transpose 2-mode
