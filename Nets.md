@@ -26,5 +26,5 @@ WA_hits
 * KKc (clean network of Keywords without loops)
  
 # Multiplied networks  
-
-
+* JK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified
+* nJK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified ('normalized' network obtained by multiplication of t(normalized WJ_hits)*(normalized WK_combinedVertices_hits_Simplified)
