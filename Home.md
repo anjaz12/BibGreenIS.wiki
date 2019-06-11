@@ -1,5 +1,6 @@
 # Bibliographic networks on Green IS & IT   
-
+[[What was done|Done]]
+[[To do|ToDo]]
 
 ## Data preparation
 [[Combine vertices with long and short names|Keywords_longShort]]   
