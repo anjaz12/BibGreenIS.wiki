@@ -19,4 +19,4 @@
 
 
 ## Useful R-code
-[[Rcode||Rcode]]
+[[Rcode|Rcode]]
