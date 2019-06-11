@@ -484,9 +484,118 @@ Highest values:
 ```
 
 
+# Find the journals where the #green_information_system is the most important/frequent.
+* Read nJK_hits.net
+* Network -> 2-Mode Networks -> Transpose 2-Mode Network
+* Partition -> Create Identity Partition [4026]
+* Partition -> Binarize Partition [3] (3 is the vertex number of #green_information_system 
+* Partition -> Create Constant Partition [Dimension: 669, COnstant: 1]
+* Put binarized partition (4026) as 1st, and constant parition (669) as second
+* Partitions -> Fuse Partitions
+* Parition -> Info`
+```
+==============================================================================
+24. Fusion of C23 and C19 (4695)
+==============================================================================
+Dimension: 4695
+The lowest value:  0
+The highest value: 2
 
+Frequency distribution of cluster values:
 
-## Repeat the above procedure for the following journals:
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      4025   85.7295      4025   85.7295 #green_it
+         1         1    0.0213      4026   85.7508 #green_information_system
+         2       669   14.2492      4695  100.0000 *****
+ ----------------------------------------------------------------
+       Sum      4695  100.0000
+```
+* Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1, 2]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 14. Extracting N13 according to C24 [1,2] (670)
+==============================================================================
+Number of vertices (n): 670
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0             53
+----------------------------------------------------------
+Total number of lines                     0             53
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1, Cols=669
+```
+* Network -> Create Vector -> Centrality -> Weighted Degree -> Input
+* Operations -> Vector + Partition -> Extract Subvector [2]    (extract indegree for journals)
+* Vector -> Create Constant Vector  [Dimension:1, Constant 0]
+* Set constant vector as 1st, and weighted indegree as 2nd
+* Vectors -> Fuse Vectors
+* Vector -> Info [+50]
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         2                      1.2340   *****
+         2        41                      0.3878   INFORM SYST FRONT
+         3        49                      0.2510   COMMUN ASSOC INF SYS
+         4        30                      0.2442   INFORM SYST J
+         5       292                      0.1667   ENVIRON SCI ENG
+         6       103                      0.1479   LECT NOTES COMPUT SC
+         7       244                      0.1250   ORGANIZACIJA
+         8       117                      0.1250   IFIP ADV INF COMM TE
+         9       230                      0.1111   PROC INT CONF COMP
+        10        84                      0.1111   TECH TECHNOL EDUC MA
+        11       196                      0.1000   ADV MATER RES-SWITZ
+        12       263                      0.0889   P ANN HICSS
+        13        68                      0.0889   ELECTRON MARK
+        14       299                      0.0887   PROC EUR CONF INFO
+        15        28                      0.0883   J STRATEGIC INF SYST
+        16        66                      0.0870   J ASSOC INF SYST
+        17       101                      0.0857   BUS INFORM SYST ENG+
+        18       100                      0.0851   EUR J INFORM SYST
+        19        32                      0.0847   IND MANAGE DATA SYST
+        20         3                      0.0800   MIS QUART
+        21       201                      0.0714   GLOB BUS REV
+        22       364                      0.0714   INT J COOP INF SYST
+        23        33                      0.0703   SUSTAINABILITY-BASEL
+        24       350                      0.0667   ENG APPL ARTIF INTEL
+        25        37                      0.0667   J COMPUT INFORM SYST
+        26       660                      0.0625   TECHNOLOGIES
+        27       164                      0.0625   IN C IND ENG ENG MAN
+        28        60                      0.0588   J ENTERP INF MANAG
+        29       406                      0.0588   INT C COMMERCE BUS
+        30        35                      0.0588   INFORM MANAGE-AMSTER
+        31        34                      0.0588   INT J INFORM MANAGE
+        32       136                      0.0588   LECT NOTES BUS INF P
+        33        50                      0.0556   J CASES INF TECHNOL
+        34        81                      0.0526   SCI IRAN
+        35       139                      0.0476   SUPPLY CHAIN MANAG
+        36       105                      0.0455   COMPUT SCI-RES DEV
+        37       200                      0.0435   J AM SOC INF SCI TEC
+        38       260                      0.0435   INTEGR SER INFORM SY
+        39       402                      0.0400   STRATEG ENTREP J
+        40         4                      0.0400   BUS SOC
+        41        52                      0.0385   TELEMAT INFORM
+        42       114                      0.0357   COMPUTING
+        43        36                      0.0357   ADV INTELL SYST
+        44       140                      0.0357   INFORM SYST MANAGE
+        45        58                      0.0345   J MANAGE INFORM SYST
+        46       226                      0.0345   INFORM TECHNOL DEV
+        47         6                      0.0345   J BUS ETHICS
+        48        64                      0.0333   INT J INNOV TECHNOL
+        49        27                      0.0313   BENCHMARKING
+        50        98                      0.0303   DECIS SUPPORT SYST
+```
+
+## Repeat the above procedure  for finding keywords in for the following journals (JOURNAL - ID Vertex):
 
 LECT NOTES COMPUT SC - 577 
 SOC NETWORKS - 51 
