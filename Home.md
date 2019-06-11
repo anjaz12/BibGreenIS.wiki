@@ -1,5 +1,5 @@
 # Bibliographic networks on Green IS & IT   
-[[What was done|Done]]
+[[What was done|Done]]   
 [[To do|ToDo]]
 
 ## Data preparation
