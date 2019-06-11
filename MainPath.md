@@ -135,16 +135,34 @@ NISHANT_R(2017)18:542	2017
 setwd("C:/Users/anjaz/Documents/Članki/GreenIS_maj2019/Data_WoS_29maj2019/Data_Green_ISandIT_combined/DataCorrected_6junij2019/PajekNetworksNew/Test_IS/Calculated Networks")
 T <- read.csv('titles.csv',sep=";",colClasses="character")
 T$code <- 1
-d <- description(netFile = 'mainPath_CiteHits_SPC.net', csvFile = 'titles.csv', T = T)
+d <- description(netFile = 'mainPath_CiteHits_SPC.net', csvFile = 'titles_mainPath_CiteHits_SP.csv', T = T)
 ```
-* ZGORNJA KODA ne dela, morda zato ker delamo z Cite_hits, v Titles.csv pa so vsa dela
-
+* Results:
+```
+                                                                                                                               title              journal year code
+1              information_system AND ENVIRONMENTALLY SUSTAINABLE DEVELOPMENT: ENERGY INFORMATICS AND NEW DIRECTIONS FOR THE IS COMMUNITY            MIS QUART 2010    1
+2                                                            ORGANIZATIONAL GREEN MOTIVATIONS FOR information_technology: EMPIRICAL STUDY J COMPUT INFORM SYST 2012    1
+3                                       Green practices-IS alignment and environmental performance: The mediating effects of coordination    INFORM SYST FRONT 2013    1
+4   Integrative framework for assessing firms' potential to undertake green_iT initiatives via virtualization - A theoretical perspective J STRATEGIC INF SYST 2011    1
+5                                                                   Exploring the Factors to green_IT Adoption of SMEs in the Philippines  J CASES INF TECHNOL 2018    1
+6                                                      information_system Solutions for Environmental Sustainability: How Can We Do More?     J ASSOC INF SYST 2016    1
+7                                 green_information_system & technologies - this generation and beyond: Introduction to the special issue    INFORM SYST FRONT 2013    1
+8                                                                                          green_IT - More Than a Three Percent Solution? IEEE INTERNET COMPUT 2009    1
+9                                                                                        Decision support for optimizing waste management         J DECIS SYST 2018    1
+10                                                                      Do Shareholders Value Green information_technology Announcements?     J ASSOC INF SYST 2017    1
+```
 
 
 # Main Path (with Cite.net)
 * Run the same procedure as above
 * Save the obtained main path
 * Run the R code to obtain titles (https://github.com/anjaz12/BibGreenIS/wiki/Rcode)
+```
+setwd("C:/Users/anjaz/Documents/Članki/GreenIS_maj2019/Data_WoS_29maj2019/Data_Green_ISandIT_combined/DataCorrected_6junij2019/PajekNetworksNew/Test_IS/Calculated Networks")
+T <- read.csv('titles.csv',sep=";",colClasses="character")
+T$code <- 1
+d <- description(netFile = 'mainPath_SPC.net', csvFile = 'titles_Cite_mainPath.csv', T = T)
+```
 ```
 ...
 41                                                                                                                                <NA>                 <NA> 2001 <NA>
