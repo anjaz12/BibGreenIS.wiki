@@ -40,5 +40,5 @@ description <- function(netFile,csvFile,T){
 setwd("C:/Users/anjaz/Documents/Članki/GreenIS_maj2019/Data_WoS_29maj2019/Data_Green_ISandIT_combined/DataCorrected_6junij2019/PajekNetworksNew/Test_IS/Calculated Networks")
 T <- read.csv('titles.csv',sep=";",colClasses="character")
 T$code <- 1
-d <- description(netFile = 'mainPath_SPC.net', csvFile = 'titles.csv', T = T)
+d <- description(netFile = 'mainPath_SPC.net', csvFile = 'titlesExtracted.csv', T = T)
 ```
