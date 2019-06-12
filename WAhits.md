@@ -55,28 +55,33 @@ Highest value of line:             30.00000000
  (               29.0000 ...               30.0000]            1      0.0107 
 ```
 * To look only of those actors who highly collaborate:
-* Network -> Create New Network -> Remove -> Lines with Value -> Lower Than [5]
+* Network -> Create New Network -> Remove -> Lines with Value -> Lower Than [3]
 * Network -> Create PArtition -> Degree -> All
 * Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*]
 * Network -> Info -> General
 ```
 ==============================================================================
-9. Extracting N8 according to C3 [1-*] (27)
+14. Extracting N13 according to C6 [1-*] (674)
 ==============================================================================
-Number of vertices (n): 27
+Number of vertices (n): 674
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
 Number of lines with value=1              0              0
-Number of lines with value#1              0             18
+Number of lines with value#1              0            862
 ----------------------------------------------------------
-Total number of lines                     0             18
+Total number of lines                     0            862
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 ```
 * Draw -> Network + First Partition
+* Proceed with islands:
+- Line islands [3,  200]
+- Canonized [Decreasing frequencies] 
+- Extract [1-56]  (obtained islands of at least 4 authors)
+- Draw Network -> Export [Figures/AA_islands_4orMoreAuthors]
 
 # Second co-authorship network
 
@@ -227,7 +232,7 @@ Frequency distribution of cluster values:
 ```
 * Select some islands and extract them
  -  Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-3]
- -  Draw -> Network + First PArtition
+ -  Draw -> Network + First Partition
 
 ## WHICH ISLANDS to find?
  - the largest island
