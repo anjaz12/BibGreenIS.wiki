@@ -23,7 +23,7 @@ WA_hits
 * WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WK_combinedVertice_hits.net)   
 
 # Transformed networks to 1-mode
-* KKc (clean network of Keywords without loops)
+* KKc (clean network of Keywords without loops) [Procedure how the network was obtained.](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)
  
 # Multiplied networks  
 * JK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified
