@@ -414,8 +414,4 @@ Highest values:
 ## Analyze the KKc network
 * Network -> Info -> Line Values [#20]
 
-# HAS TO BE CORRECTED FROM THERE ON
-# KKnorm 
-* File -> Network -> Read [WK_combinedVertice_hits_Simplified.net]
-* Macro -> Play -> [select the macro in the folder] norm2.mcr (1931  (= size of rows (works))  (Note: The macro is not originally in the Pajek files, Vlado prepared it. It is for normalization...)
-* Normalized network Transpose 2-mode
+
