@@ -1,4 +1,4 @@
-# Construct KK network  (network co-occurence)
+# Construct KK network  (network network of keywords co-occurence)
 
  (the below procedure is the same as multiplying t(WK)*WK network and transforming bidirected arcs to edges)
 
