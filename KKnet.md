@@ -98,4 +98,33 @@ Highest values:
 
 ***
 
-***
+## Construct normalized WK network (a normalized network of works x keywords)
+* File -> Network -> Read [WK_combinedVertice_hits_Simplified.net]
+* Macro -> Play -> [select the macro in the folder] norm2.mcr (1931  (= size of rows (works))  (Note: The macro is not originally in the Pajek files, Vlado prepared it. It is for normalization...)
+* Network -> Save Network [nWK_combinedVertice_hits.net]
+* Network -> Create Vector -> Centrality -> Degree -> Input
+* Partition -> Canonical partition -> With decreasing frequencies
+* Partition -> Info [100]
+
+### Construct normalized KK network (normalized network of keywords co-occurence)
+* Select Normalized WK network (nWK) and transpose it into one mode
+* Network -> 2-Mode Network -> 2-Mode Network to 1-Mode -> Columns [Mark Option include loops]
+* Network -> Info -> General
+```
+==============================================================================
+3. Network from COLS in affiliation network N2 (4026)
+==============================================================================
+Number of vertices (n): 4026
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0         129781
+----------------------------------------------------------
+Total number of lines                     0         129781
+----------------------------------------------------------
+Number of loops                           0           4026
+Number of multiple lines                  0              0
+----------------------------------------------------------
+```
+* 
