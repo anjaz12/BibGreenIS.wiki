@@ -20,10 +20,15 @@ WJ_hits
 WA_hits 	                
 ```
 # Simplified networks
-* WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WK_combinedVertice_hits.net)   
+* WK_combinedVertice_hits_Simplified (reduced multiple lines and valued lines in WK_combinedVertice_hits.net)  [[Procedure how the network was obtained.](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)] 
+
+# Normalized networks
+* nWK_combinedVertice_hits (normalized network of WK_combinedVertice_hits_Simplified)   [[Procedure how the network was obtained.](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)]
+
 
 # Transformed networks to 1-mode
 * KKc (clean network of Keywords without loops) [[Procedure how the network was obtained.](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)]
+* nKKc (Normalized clean network of Keywords without loops) [[Procedure how the network was obtained.](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)]
  
 # Multiplied networks  
 * JK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified
