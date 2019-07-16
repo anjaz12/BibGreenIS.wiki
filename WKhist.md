@@ -2,7 +2,7 @@
 * Read WK network   
 * Network -> Info-> General   
 ```
-==============================================================================
+=============================================================================
 Info on 2-Mode Network 1. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\WK.net [2-Mode] (345695)
 ==============================================================================
 Number of vertices (n): 345695
