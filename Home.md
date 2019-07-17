@@ -21,7 +21,10 @@
 
 
 [[Main Path|MainPath]]   
-[[KeywordsJournals|KeywordsJournals]]
+
+[[KeywordsJournals (on hits)|KeywordsJournalsHits]]   
+[[KeywordsJournals (on reduced networks)|KeywordsJournalsReducedNets]]
+
 ## Results
 
 
