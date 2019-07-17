@@ -7,7 +7,7 @@ We use Temporal quantities approach - Downloaded Python files from GitHub Nets (
 The commands are stored in the file MakeTimeWK.py.
 Be sure that file is saved without BOM, and does not have [] (replace them). (!) Simplify the network: line values = 1.
 
-And here I have a problems: 
+And here I have a problem: 
 I'm supposed to use a reduced WK network. As I understood, it should be WK_combinedVertices_hits_simplified. I called it WKhs.net (I also opened it in Pajek and saved without coordinates to make it taking less space). The info on this file: 
 ```
 ==============================================================================
