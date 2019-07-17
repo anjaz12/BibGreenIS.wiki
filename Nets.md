@@ -7,7 +7,14 @@
 # Combine long and short names of vertices
 * WK_combinedVertices
 
-# Reduced network to hits
+# Reduced network to hits and citing articles (without terminal (only references)) [[Procedure how the networks were obtained.](https://github.com/anjaz12/BibGreenIS/wiki/NetsR)]
+* WA_r
+* WJ_r
+* WK_combinedVertices_r
+* Cite_r
+
+
+# Reduced network to hits [[Procedure how the networks were obtained.](https://github.com/anjaz12/BibGreenIS/wiki/NetsHits)]
 * WA_hits
 * WJ_hits
 * WK_combinedVertices_hits
