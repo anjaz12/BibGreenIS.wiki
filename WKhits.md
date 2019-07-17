@@ -202,7 +202,7 @@ Highest values:
 * Vector -> Save [WK_combinedVertices_hits_indegree.vec]  
 
 ## Outdegree (number of different keywords in a paper)
-* Network -> Create Cector -> Centrality -> Degree -> Output
+* Network -> Create Vector -> Centrality -> Degree -> Output
 * Vector -> Info [+100]
 ```
 ==============================================================================
