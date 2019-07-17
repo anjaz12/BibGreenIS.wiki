@@ -4,7 +4,7 @@
 
 ## Data preparation
 [[Combine vertices with long and short names|Keywords_longShort]]  
-[[Reducing the networks (without terminal (only references))|NetsR]] 
+[[Reducing the networks (without terminal (only references))|NetsR]]    
 [[Reducing the networks to hits|NetsHits]]   
 
 ## Collection of networks
