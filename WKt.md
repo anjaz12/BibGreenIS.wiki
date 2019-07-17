@@ -66,5 +66,5 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum    332049  100.0000
 ```
-So, there are 11461 hits. Why do we have 1931 in hits WK file? 
+So, there are 11461 hits. Why do we have 1931 in hits WK file? Something is wrong with Year.clu and DC.clu files? 
 
