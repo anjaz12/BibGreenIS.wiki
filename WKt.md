@@ -1,6 +1,4 @@
-# [[How to|HowToT]]
-
-We use Temporal quantities approach - Downloaded Python files from GitHub Nets ([more about it](https://github.com/bavla/SocNet/wiki/SetUp)) 
+### [[How to|HowToT]]
 
 # [[Files preparation|FilesPrep]]
 
