@@ -233,4 +233,80 @@ Number of loops                           0           4026
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 ```
-* 
+*  Network -> Create New Network -> Transform -> Remove Loops
+*  Network -> Save [nKKc.net] (clean normalized network of Keywords without loops)
+* Network -> Info -> General
+```
+==============================================================================
+29. nKKc (4026)
+==============================================================================
+Number of vertices (n): 4026
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0         125755
+----------------------------------------------------------
+Total number of lines                     0         125755
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+```
+
+## Analyze nKKC network
+* Network -> Create Partition -> Islands -> mark [Generate network with islands]
+* Network -> Create Partition -> Islands -> Line Weights -> sizes [Min: 2, Max:50]  (For sizes [Min: 2, Max: 200] the same number of islands is obtained. So island with 50 vertices is a subset of island with 200 vertices.)
+* Partition -> Canonical Partition -> With Decreasing Frequencies
+* Partition -> Info
+```
+55. Canonized [Decreasing frequencies] C54 (4026)
+==============================================================================
+Dimension: 4026
+The lowest value:   0
+The highest value: 36
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3903   96.9449      3903   96.9449 impression
+         1        50    1.2419      3953   98.1868 #green_it
+         2         4    0.0994      3957   98.2861 site
+         3         3    0.0745      3960   98.3607 energy_informatics
+         4         2    0.0497      3962   98.4103 kong
+         5         2    0.0497      3964   98.4600 species
+         6         2    0.0497      3966   98.5097 geochemistry
+         7         2    0.0497      3968   98.5594 raspberry
+         8         2    0.0497      3970   98.6090 long
+         9         2    0.0497      3972   98.6587 interaction
+        10         2    0.0497      3974   98.7084 semi
+        11         2    0.0497      3976   98.7581 competitive
+        12         2    0.0497      3978   98.8077 publish
+        13         2    0.0497      3980   98.8574 junction
+        14         2    0.0497      3982   98.9071 agent
+        15         2    0.0497      3984   98.9568 greenhouse
+        16         2    0.0497      3986   99.0065 bin
+        17         2    0.0497      3988   99.0561 mode
+        18         2    0.0497      3990   99.1058 physical
+        19         2    0.0497      3992   99.1555 scorecard
+        20         2    0.0497      3994   99.2052 land
+        21         2    0.0497      3996   99.2548 balancing
+        22         2    0.0497      3998   99.3045 temporal
+        23         2    0.0497      4000   99.3542 quality
+        24         2    0.0497      4002   99.4039 review
+        25         2    0.0497      4004   99.4536 chain
+        26         2    0.0497      4006   99.5032 carbon
+        27         2    0.0497      4008   99.5529 petri
+        28         2    0.0497      4010   99.6026 e
+        29         2    0.0497      4012   99.6523 remote
+        30         2    0.0497      4014   99.7019 coastal
+        31         2    0.0497      4016   99.7516 internet
+        32         2    0.0497      4018   99.8013 life
+        33         2    0.0497      4020   99.8510 change
+        34         2    0.0497      4022   99.9006 random
+        35         2    0.0497      4024   99.9503 case
+        36         2    0.0497      4026  100.0000 diode
+ ----------------------------------------------------------------
+
+```
