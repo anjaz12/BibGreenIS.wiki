@@ -44,4 +44,58 @@ We got files `WKins.json` and `WKcum.json`
 
 # Analysis of WKins and WKcum 
 
+```
+>>> net = wdir+"/WKins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Green IT/WK/WKins.json'
+>>> WKi = N.loadNetJSON(net)
+>>> K = list(WKi.nodesMode(2))
+>>> len(K)
+4026
+>>> wInDeg = [ [a,WKi._nodes[a][3]['lab'],WKi.TQnetInSum(a)] for a in K ]
+>>> Tot = [(e[0], TQ.total(e[2])) for e in wInDeg ]
+>>> for i in range(20): print (i, Tot[i][1],WKi._nodes[Tot[i][0]][3]['lab']) ## you get the list of first 20 nodes and their values 
+
+## to have the values sorted: 
+>>> def takeSecond(elem): return elem[1]
+>>> Tot.sort(key=takeSecond, reverse=True)
+>>> for i in range(20): print (i, Tot[i][1],WKi._nodes[Tot[i][0]][3]['lab'])
+
+0 651 energy
+1 486 green_computing
+2 420 green
+3 378 management
+4 371 environmental
+5 351 #green_it
+6 313 datum
+7 298 cloud
+8 297 compute
+9 291 model
+10 267 power
+11 266 information
+12 248 sustainability
+13 245 base
+14 241 efficiency
+15 217 performance
+16 209 consumption
+17 208 information_system
+18 195 technology
+19 184 sustainable
+
+## how to produce a picture 
+>>> def picture(i,c="red"):
+    tq = wInDeg[i][2]; tit = wInDeg[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+>>> ki = { WKi._nodes[a][3]['lab']:i for i,a in enumerate (K)}
+>>> ki['energy']
+52
+>>> tq = wInDeg[52][2]
+>>> TQ.TqSummary(tq)
+(1970, 2020, 0, 105)
+>>> TQmax = 110; Tmin = 1970; Tmax = 2020; w = 800; h = 500
+>>> picture(ki['energy'],c="red")
+```
+
+
+
 
