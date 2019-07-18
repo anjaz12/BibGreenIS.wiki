@@ -23,7 +23,7 @@
 [[KeywordsJournals (on hits)|KeywordsJournalsHits]]   
 [[KeywordsJournals (on reduced networks)|KeywordsJournalsReducedNets]]
 
-[[Temporal Keywords|WKt]]
+[[Temporal Keywords|Temp_WKt]]
 
 ## Results
 
