@@ -102,9 +102,115 @@ Highest values:
 * File -> Network -> Read [WK_combinedVertice_hits_Simplified.net]
 * Macro -> Play -> [select the macro in the folder] norm2.mcr (1931  (= size of rows (works))  (Note: The macro is not originally in the Pajek files, Vlado prepared it. It is for normalization...)
 * Network -> Save Network [nWK_combinedVertice_hits.net]
-* Network -> Create Vector -> Centrality -> Degree -> Input
+* Network -> Create Partition -> Centrality -> Degree -> Input
 * Partition -> Canonical partition -> With decreasing frequencies
 * Partition -> Info [100]
+```
+The highest clusters values: 
+
+      Rank    Vertex   Cluster     Id
+-------------------------------------
+         1      2064       115     efficiency
+         2      1986       114     datum
+         3      2205       113     application
+         4      2057       112     engineering
+         5      2048       111     resource
+         6      2029       110     model
+         7      2363       109     approach
+         8      1974       108     information_system
+         9      2242       107     virtual
+        10      2119       106     business
+        11      1966       105     framework
+        12      1941       104     management
+        13      2695       103     issue
+        14      2160       102     study
+        15      1934       101     #green_information_system
+        16      1969       100     perspective
+        17      2261        99     server
+        18      1993        98     decision
+        19      1960        97     information
+        20      2310        96     cloud
+        21      2058        95     design
+        22      2291        94     aware
+        23      2112        93     behavior
+        24      1955        92     sustainability
+        25      2277        91     ict
+        26      2504        90     save
+        27      2683        89     research
+        28      2003        88     sensor
+        29      1982        87     computing
+        30      1999        86     machine
+        31      2198        85     green
+        32      2039        84     performance
+        33      1992        83     consumption
+        34      2939        82     multi
+        35      2074        81     technology
+        36      1950        80     environmental
+        37      2600        79     green_computing
+        38      2069        78     optimization
+        39      2490        77     efficient
+        40      2037        76     strategy
+        41      2520        75     metric
+        42      2077        74     development
+        43      2045        73     base
+        44      2307        72     compute
+        45      2086        71     impact
+        46      1932        70     #green_it
+        47      2405        69     scale
+        48      2080        68     sustainable
+        49      2286        67     life
+        50      2201        66     software
+        51      2005        65     smart
+        52      1948        64     practice
+        53      2007        63     power
+        54      2543        62     algorithm
+        55      2559        61     center
+        56      1933        60     #green_ict
+        57      2208        59     use
+        58      2197        58     green_software
+        59      1984        57     energy
+        60      1944        56     adoption
+        61      1991        55     network
+        62      2390        55     environment
+        63      1976        54     gi
+        64      2298        54     method
+        65      3116        53     scheduling
+        66      2194        53     process
+        67      2162        52     analysis
+        68      2090        52     service
+        69      2511        51     waste
+        70      2122        51     grid
+        71      1957        50     social
+        72      2356        50     infrastructure
+        73      1975        49     challenge
+        74      3910        49     cluster
+        75      2923        48     virtualization
+        76      2125        48     case
+        77      1994        47     support
+        78      2126        47     environmental_information_system
+        79      2031        46     review
+        80      3038        46     cost
+        81      2232        46     make
+        82      2321        45     simulation
+        83      2134        45     policy
+        84      2054        45     control
+        85      2319        44     user
+        86      2276        44     factor
+        87      4249        44     consolidation
+        88      2295        43     communication
+        89      2222        43     dynamic
+        90      2095        43     architecture
+        91      1945        42     innovation
+        92      3239        42     distribute
+        93      2087        42     web
+        94      2876        41     carbon
+        95      2510        41     integrate
+        96      2145        41     monitoring
+        97      2041        40     firm
+        98      2008        40     big
+        99      2280        40     knowledge
+       100      1971        39     digital
+```
 
 ### Construct normalized KK network (normalized network of keywords co-occurence)
 * Select Normalized WK network (nWK) and transpose it into one mode
