@@ -1,8 +1,8 @@
-# How to 
+# [[How to|HowToT]]
 
 We use Temporal quantities approach - Downloaded Python files from GitHub Nets ([more about it](https://github.com/bavla/SocNet/wiki/SetUp)) 
 
-# Files preparation
+# [[Files preparation|FilesPrep]]
 
 I'm supposed to use a reduced WK network. As I understood, it should be WK_combinedVertices_hits_simplified. I called it WKhs.net (I also opened it in Pajek and saved without coordinates to make it taking less space). The info on this file: 
 ```
