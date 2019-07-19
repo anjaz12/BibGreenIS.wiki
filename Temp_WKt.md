@@ -181,7 +181,9 @@ rPF   =  2
 >>> picture(ki['datum'],c="green")
 >>> picture(ki['cloud'],c="green")
 >>> picture(ki['compute'],c="green")
->>> 
+>>> picture(ki['#green_ict'],c="green")
+>>> picture(ki['information_system'],c="green")
+>>> picture(ki['#green_information_system'],c="green")
 ```
 
 
