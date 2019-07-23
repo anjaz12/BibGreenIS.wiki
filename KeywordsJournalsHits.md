@@ -191,9 +191,9 @@ Frequency distribution of cluster values:
 * Constant vector [Dimension: 1, Constant: 0]
 * Set the constant vector (of size 1) as 1st, and weighted degree network (size 4017) as 2nd
 * Vectors -> Fuse vectors (New vector has size 4017)
-* Info -> Vectors [+50]    (look at first 50 keywords in that journal)  (now we can see the labels - most important keywords)
+* Info -> Vectors [+100]    (look at first 50 keywords in that journal)  (now we can see the labels - most important keywords) (Network Journal X keywords has to be selected (dim 1 x 4017))
 * Save the vector values to the Excel file [TopJournals_Keywords.xlsx]
-* Info -> Vector [+50]
+* Info -> Vector [+100]
 ```
 ==============================================================================
 20. Fusion of V18 and V19 (4018)
