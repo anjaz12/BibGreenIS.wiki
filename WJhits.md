@@ -1,48 +1,10 @@
-## Analyze WKhits network
+## Analyze WKhits network _(Results corrected based on the networks without phrases)_
 
-* Read network WK_combinedVertices_hits.net
+* Read network WJ__hits.net
 * Network -> Info -> General
 ```
 ==============================================================================
-Info on 2-Mode Network 32. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Calculated networks\WJ_hits.net [2-Mode] (2600)
-==============================================================================
-Number of vertices (n): 2600
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Total number of lines                  2995              0
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines               1012              0
-----------------------------------------------------------
-
-2-Mode Network: Rows=1931, Cols=669
-```
-* Network - 2-mode network - partition into 2 modes
-* Partition -> Info
-```
-==============================================================================
-17. 2-Mode partition of N32 (2600)
-==============================================================================
-Dimension: 2600
-The lowest value:  1
-The highest value: 2
-
-Frequency distribution of cluster values:
-
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         1      1931   74.2692      1931   74.2692 DAVIDSON_E(2011):421
-         2       669   25.7308      2600  100.0000 *****
- ----------------------------------------------------------------
-       Sum      2600  100.0000
-```
-* Network -> Create New Network -> Transform -> Line Values  -> Set all line values to 1
-* Network -> Create New Network -> Transform -> Remove  -> Multiple Lines -> Single Line
-* Network -> Info -> General
-```
-==============================================================================
-Info on 2-Mode Network 34. Simplification (Single Line) of N33 (2600)
+Info on 2-Mode Network 22. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\Calculated networks\WJ_hits.net [2-Mode] (2600)
 ==============================================================================
 Number of vertices (n): 2600
 ----------------------------------------------------------
@@ -56,6 +18,29 @@ Number of multiple lines                  0              0
 
 2-Mode Network: Rows=1931, Cols=669
 ```
+* Network - 2-mode network - partition into 2 modes
+* Partition -> Info
+```
+
+==============================================================================
+23. 2-Mode partition of N22 (2600)
+==============================================================================
+Dimension: 2600
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      1931   74.2692      1931   74.2692 DAVIDSON_E(2011):421
+         2       669   25.7308      2600  100.0000 *****
+ ----------------------------------------------------------------
+       Sum      2600  100.0000
+
+
+```
+
 
 ## Indegree 
 
@@ -63,7 +48,7 @@ Number of multiple lines                  0              0
 * Info -> Vector [+50]   (look for the firs 50 jornals according to number of published works)
 ```
 ==============================================================================
-16. Input Degree of N34 (2600)
+11. Input Degree of N22 (2600)
 ==============================================================================
 Dimension: 2600
 The lowest value:                         0.0000
@@ -84,7 +69,7 @@ Highest values:
          9      2048                     19.0000   FUTURE GENER COMP SY
         10      2042                     15.0000   COMPUTER
         11      1963                     15.0000   SUSTAINABILITY-BASEL
-        12      2018                     12.0000   IT PROF
+        12      2018                     12.0000   INFORMATION TECHNOLOGY PROF
         13      1986                     12.0000   PROCEDIA COMPUT SCI
         14      2341                     11.0000   CLUSTER COMPUT
         15      2138                     11.0000   J SUPERCOMPUT
@@ -112,7 +97,7 @@ Highest values:
         37      2230                      6.0000   ADV ENVIRON RES
         38      2201                      6.0000   APPL MECH MATER
         39      2117                      6.0000   COMPUT J
-        40      2111                      6.0000   PROGR IS
+        40      2111                      6.0000   PROGR INFORMATION SYSTEM 
         41      2044                      5.0000   COMPUTING
         42      2035                      5.0000   COMPUT SCI-RES DEV
         43      2031                      5.0000   BUS INFORM SYST ENG+
@@ -123,7 +108,8 @@ Highest values:
         48      2377                      5.0000   INT CONF CLOUD COMP
         49      2063                      5.0000   LECT NOTES ARTIF INT
         50      2030                      4.0000   EUR J INFORM SYST
+--------------------------------------------------------
 ```
 
 * Operations - Vector + Partition - Extract SubVector [2] (=669 nodes)
-* File -> Vector -> Save [WJ_hits_Indegree.clu]
+* File -> Vector -> Save [vec_WJ_hits_Indegree.clu]
