@@ -61,7 +61,7 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=669, Cols=4017
 ```
 ________________________________________________________________________________________________________________
-# Analyze keywords in chosen journals (first with JK_hits.net (later with normalized one)
+# Analyze keywords in chosen journals  nJK_hits.net (non-normalized network JK_hits could be also used in analyses for comparison )
 
 ## Check which journals has the largest number of published works
 * Network -> Read -> WJ_hits.net
