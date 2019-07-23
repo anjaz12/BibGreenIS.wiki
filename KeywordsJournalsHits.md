@@ -93,8 +93,9 @@ ________________________________________________________________________________
 ```
 
 
-## Analysis of keywords in the journal LECT NOTES COMPUT SC [102]   (click on magnifying glass in Networks and search for LECT NOTES COMPUT SC -> it has ID number 102)
+## Analysis of keywords in the journal LECT NOTES COMPUT SC [102] 
 * (Select nJK_hits.net network) (non-normalized network JK_hits.net could be also used in analyses for comparison, but prefered is nJK_hits)
+*  click on magnifying glass in Networks and search for LECT NOTES COMPUT SC -> it has ID number 102
 * Partition -> Create Identity partition [669]   (669 = number of journals)
 * Binarize Partition [102]
 * Partition -> Info
