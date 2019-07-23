@@ -117,7 +117,7 @@ Frequency distribution of cluster values:
        Sum       669  100.0000
 ```
 * Partition -> Create Constant Partition  [Dimension: 4017, Constant: 1] (as JK 2-Mode Network: Rows=669, Cols=4017)
-* Select  binarized partition (669) as 1at and  constant partition (4017) as 2nd 
+* Select  binarized partition (669) as 1st and  constant partition (4017) as 2nd 
 * Partitions -> Fuse partitions
 * Partition -> Info
 ```
@@ -182,9 +182,9 @@ Frequency distribution of cluster values:
 
 * Network -> Create Vector -> Centrality ->  Weighted degree -> Input (to compute WEIGHTED indegree vector for network of LECT NOTES COMPUT SCL and its keywords)
 * We need to Extract the Keywords part:
-- select Input WEIGHTED degree vector
-- select the previously obtained partition (1= journal, 2=keywords) 
-- Operations -> Vector+Partition -> Extract subvector [2]
+   - select Input WEIGHTED degree vector
+   - select the previously obtained partition (1= journal, 2=keywords) 
+   - Operations -> Vector+Partition -> Extract subvector [2]
 
 * To get labels we need to 'complete' this with vector (that would have the same size as previous vector (4018 and not 4017)
 * Vector -> Create Constant vector of 0 of set Journals (size of cluster that we search for):
