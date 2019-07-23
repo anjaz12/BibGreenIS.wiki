@@ -264,7 +264,8 @@ ________________________________________________________________________________
 * AND Save the obtained network of TheJournal x keywords  [nJK_journal_NAMEofTheJOURNAL.net]
 * AND Save the vector values to the Excel file [TopJournals_Keywords.xlsx]
 
-## INFORM SYST FRONT [40]
+### INFORM SYST FRONT [40]
+### FUTURE GENER COMP SY [117]
 
 
 LECT NOTES COMPUT SC - 577 
