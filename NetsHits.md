@@ -1,4 +1,4 @@
-## Reduce networks to hits  (_Results corrected based on the networks withouth phrases_)
+## Reduce networks to hits  (_Results corrected based on the networks without phrases_)
 ### WK
 * File -> Network - Read  [WK.net]
 * Network -> Info -> General 
