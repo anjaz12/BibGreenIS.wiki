@@ -61,7 +61,7 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=669, Cols=4017
 ```
 ________________________________________________________________________________________________________________
-# Analyze keywords in chosen journals  nJK_hits.net (non-normalized network JK_hits could be also used in analyses for comparison )
+# Analyze keywords in chosen journals  
 
 ## Check which journals has the largest number of published works
 * Network -> Read -> WJ_hits.net
@@ -93,8 +93,8 @@ ________________________________________________________________________________
 ```
 
 
-## LECT NOTES COMPUT SC [102]   (click on magnifying glass in Networks and search for LECT NOTES COMPUT SC -> it has ID number 102)
-* (Select nJK_hits.net network)
+## Analysis of keywords in the journal LECT NOTES COMPUT SC [102]   (click on magnifying glass in Networks and search for LECT NOTES COMPUT SC -> it has ID number 102)
+* (Select nJK_hits.net network) (non-normalized network JK_hits.net could be also used in analyses for comparison, but prefered is nJK_hits)
 * Partition -> Create Identity partition [669]   (669 = number of journals)
 * Binarize Partition [102]
 * Partition -> Info
