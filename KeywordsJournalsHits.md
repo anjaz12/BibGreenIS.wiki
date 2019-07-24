@@ -7,22 +7,24 @@
 * Network -> Info -> General
 ```
 ==============================================================================
-Info on 2-Mode Network 17. Multiplying N16 * N15 [2-Mode] (4686)
+Info on 2-Mode Network 21. Multiplying N20 * N12 [2-Mode] (4686)
 ==============================================================================
 Number of vertices (n): 4686
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1              0          17045
-Number of lines with value#1              0           2845
+Number of lines with value=1              0          17043
+Number of lines with value#1              0           2848
 ----------------------------------------------------------
-Total number of lines                     0          19890
+Total number of lines                     0          19891
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=669, Cols=4017
+Density [2-Mode] = 0.00740165
+Average Degree = 8.48954332
 ```
 
 ## nJK (normalized)
@@ -43,29 +45,31 @@ WK_combinedVertices_hits_Simplified: Rows=1931, Cols=4017
 * Network -> Info -> General
 ```
 ==============================================================================
-Info on 2-Mode Network 21. Multiplying N20 * N19 [2-Mode] (4686)
+Info on 2-Mode Network 25. Multiplying N23 * N24 [2-Mode] (4686)
 ==============================================================================
 Number of vertices (n): 4686
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
 Number of lines with value=1              0              0
-Number of lines with value#1              0          19890
+Number of lines with value#1              0          19891
 ----------------------------------------------------------
-Total number of lines                     0          19890
+Total number of lines                     0          19891
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=669, Cols=4017
+Density [2-Mode] = 0.00740165
+Average Degree = 8.48954332
 ```
 ________________________________________________________________________________________________________________
 # Analyze keywords in chosen journals  
 
 ## Check which journals has the largest number of published works
 * Network -> Read -> WJ_hits.net
-* Network -> Create VEctor -> Centrality -> Degree -> Input
+* Network -> Create Vector -> Centrality -> Degree -> Input
 * Info -> Vector [+20] (look for the firs 50 jornals according to number of published works)
 ```
       Rank    Vertex                       Value   Id
@@ -187,8 +191,7 @@ Frequency distribution of cluster values:
    - Operations -> Vector+Partition -> Extract subvector [2]
 
 * To get labels we need to 'complete' this with vector (that would have the same size as previous vector (4018 and not 4017)
-* Vector -> Create Constant vector of 0 of set Journals (size of cluster that we search for):
-* Constant vector [Dimension: 1, Constant: 0]
+* Vector -> Create Constant vector of 0 of set Journals (size of cluster that we search for): Constant vector [Dimension: 1, Constant: 0]
 * Set the constant vector (of size 1) as 1st, and weighted degree network (size 4017) as 2nd
 * Vectors -> Fuse vectors (New vector has size 4017)
 * Info -> Vectors [+100]    (look at first 50 keywords in that journal)  (now we can see the labels - most important keywords) (Network Journal X keywords has to be selected (dim 1 x 4017))
@@ -257,8 +260,31 @@ Highest values:
         49       163                      0.1778   orient
         50        83                      0.1736   fuzzy
 ```
-* Network -> Save [nJK_journal_LECT_NOTES_COMPUT_SC.net]
+* Save the nework of connected vertices (journal AND keywords inside journal):
+- Network -> Create Partition -> Components -> Strong [Min size of component: 2]
+- Partition -> Info
+- Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1]
+- Network -> Save [nJK_LECT_NOTES_COMPUT_SC.net]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 3. Extracting N2 according to C6 [1-*] (311)
+==============================================================================
+Number of vertices (n): 311
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0            310
+----------------------------------------------------------
+Total number of lines                     0            310
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=1, Cols=310
+```
 ____________________________________________________________________________________________________
 ## Repeat the above procedure  for finding keywords in for the following journals (JOURNAL - ID Vertex):
 * AND Save the obtained network of TheJournal x keywords  [nJK_journal_NAMEofTheJOURNAL.net]
