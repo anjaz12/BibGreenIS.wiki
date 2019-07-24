@@ -10,15 +10,17 @@ Number of vertices (n): 345682
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                247464              0
+Total number of lines                247491              0
 ----------------------------------------------------------
 Number of loops                           0              0
-Number of multiple lines              34581              0
+Number of multiple lines              34588              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=332047, Cols=13635
+
 Density [2-Mode] = 0.00005466
-Average Degree = 1.43174363
+Average Degree = 1.43189984
+
 ```
 * Network -> Transform -> Remove -> Multiple Lines -> SIngle Line
 * File -> Partition -> Read DC.clu
@@ -69,7 +71,7 @@ Number of vertices (n): 15566
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                 28877              0
+Total number of lines                 28895              0
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
@@ -146,16 +148,19 @@ Frequency distribution of cluster values:
 Info on 2-Mode Network 34. Extracting N32 according to C34 [1] (5948)
 ==============================================================================
 Number of vertices (n): 5948
+Number of vertices (n): 5948
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                 28877              0
+Total number of lines                 28895              0
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=1931, Cols=4017
+Density [2-Mode] = 0.00372511
+Average Degree = 9.71587088
 ```
 * Network -> Save [WK_hits.net]
 
