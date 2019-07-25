@@ -320,5 +320,7 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 * Analyze the obtained network, e.g. search for line islands:
 - Network -> Create PArtition -> Islands -> Line Weights [Min size: 2, Max size:30]
 - Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*] 
+- Network -> Create New Network -> Transform -> Sort Lines -> Line Values _> Asceding [MAke new network: Yes]
 - Draw -> Network
+* Network -> Save [nKK_LECT_NOTES_COMPUT_SC_rVert_LineIsland30.net]
 
