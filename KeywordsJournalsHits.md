@@ -290,15 +290,35 @@ ________________________________________________________________________________
 * AND Save the obtained network of TheJournal x keywords  [nJK_journal_NAMEofTheJOURNAL.net]
 * AND Save the vector values to the Excel file [TopJournals_Keywords.xlsx]
 
-### INFORM SYST FRONT [40]
-### FUTURE GENER COMP SY [117]
-### ENVIRON MODELL SOFTW [54]
-### J CLEAN PROD [28]
-### IFIP ADV INF COMM TE [116]
-### SUSTAIN COMPUT-INFOR [89]
-### COMPUTER [111]
-### STUD SYST DECIS CONT [174]
+### Selected journals:
+* INFORM SYST FRONT [40]
+* FUTURE GENER COMP SY [117]
+* ENVIRON MODELL SOFTW [54]
+* J CLEAN PROD [28]
+* IFIP ADV INF COMM TE [116]
+* SUSTAIN COMPUT-INFOR [89]
+* COMPUTER [111]
+* STUD SYST DECIS CONT [174]
 
 
-
+## Draw the obtained network of keywords inside journal
+We would like to map keywords inside journal (to get the scope of the journal), so we decided that we will delete 8 the most frequent keywords (green, system, information, technology, energy, computing, environmental, management) from the obtained 1-mode network of keywords.
+* Network -> Read [nJK_LECT_NOTES_COMPUT_SC.net]
+* Network -> 2-Mode Networks -> 2-Mode to 1-Mode -> Include Loops
+* Network -> 2-Mode Networks -> 2-Mode to 1-Mode -> Columns 
+* Network -> Create Vector -> Get Loops (could be used to draw sizes of vertices)
+* Network -> Create New Network -> Transform -> Remove Loops
+* Network -> Save [nKK_LECT_NOTES_COMPUT_SC.net]
+* To delete vertices (green, system, information, technology, energy, computing, environmental, management) do the following:
+- Click on Magnifying glass in Networks and search for ID Number of vertices (e.g. green -> 9). The ID numbers of 8 selected keywords are: 9,3,1,32,16,15,7,2 **Note: if a 2-mode network Journal x Keywords without deleting unconnected vertices will be used, then vertices would have the same ID numbers (25,10,6,102,52,49,18,8
+) for all journals. In the next step the network could be reduced to a connected component.**
+- Partition -> Create Identity partition [310]
+- Partition -> Binaraze Partition [9,3,1,32,16,15,7,2]
+- (If you would like to check that th right vertices would be deleted: Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1] AND Draw -> Nerwork)
+- Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [0]
+- Operations -> Vector + Partition  -> Extract Subvector [1] (if we would like to have also subvector of loops)
+* Analyze the obtained network, e.g. search for line islands:
+- Network -> Create PArtition -> Islands -> Line Weights [Min size: 2, Max size:30]
+- Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*] 
+- Draw -> Network
 
