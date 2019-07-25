@@ -310,7 +310,7 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 * Network -> Create New Network -> Transform -> Remove Loops
 * Network -> Save [nKK_LECT_NOTES_COMPUT_SC.net]
 * To delete vertices (green, system, information, technology, energy, computing, environmental, management) do the following:
-- Click on Magnifying glass in Networks and search for ID Number of vertices (e.g. green -> 9). The ID numbers of 8 selected keywords are: 9,3,1,32,16,15,7,2 **Note: if a 2-mode network Journal x Keywords without deleting unconnected vertices will be used, then vertices would have the same ID numbers (25,10,6,102,52,49,18,8
+- Click on Magnifying glass in Networks and search for ID Number of vertices (e.g. green -> 9). The ID numbers of 8 selected keywords are: 9,3,1,32,16,15,7,2 **Note: if an 1-mode network of keywords (size 4017) constructed from  2-mode network Journal x Keywords (site 1x 4017) without deleting unconnected vertices will be used, then vertices would have the same ID numbers (25,10,6,102,52,49,18,8
 ) for all journals. In the next step the network could be reduced to a connected component.**
 - Partition -> Create Identity partition [310]
 - Partition -> Binaraze Partition [9,3,1,32,16,15,7,2]
