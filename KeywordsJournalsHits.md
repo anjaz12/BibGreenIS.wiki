@@ -614,8 +614,6 @@ Highest values:
 ```
 
 
-* Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*]
-Weighted Input Degree Partition into 2 modes
 
 ##  IDF - Inverse Document Frequency
 * Calculate:
