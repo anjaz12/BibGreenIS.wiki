@@ -44,3 +44,7 @@ WA_hits
  
 * JK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified
 * nJK_hits.net = t(WJ_hits)*WK_combinedVertices_hits_Simplified ('normalized' network obtained by multiplication of t(normalized WJ_hits)*(normalized WK_combinedVertices_hits_Simplified)
+
+## Networks obtained when analysing keywords inside journals
+* LECT_NOTES_COMPUT_SC_keywords.net  (2-mode network of keywords inside LECT NOTES COMPUT SC
+ journal) [Procedure how the network was obtained](https://github.com/anjaz12/BibGreenIS/wiki/KeywordsJournalsHits)
