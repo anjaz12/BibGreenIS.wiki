@@ -402,42 +402,383 @@ Frequency distribution of cluster values:
 * Network -> Info -> General
 ```
 ==============================================================================
-Info on 2-Mode Network 2. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WJ_hits.net [2-Mode] (2600)
+Info on 2-Mode Network 5. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\JK_hits.net [2-Mode] (4686)
 ==============================================================================
-Number of vertices (n): 2600
+Number of vertices (n): 4686
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                  1983              0
+Number of lines with value=1              0          17043
+Number of lines with value#1              0           2848
+----------------------------------------------------------
+Total number of lines                     0          19891
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
-
-2-Mode Network: Rows=1931, Cols=669
 ```
 * Network -> Create Partition -> Degree -> All
 * Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
 ```
 ==============================================================================
-3. All Degree Partition of N2 (2600)
+5. All Degree Partition of N5 (4686)
 ==============================================================================
-Dimension: 2600
-The lowest value:    1
-The highest value: 544
+Dimension: 4686
+The lowest value:     1
+The highest value: 1721
 
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         1      2318   89.1538      2318   89.1538 JENKIN_T(2011)21:17
+         1      2131   45.4759      2131   45.4759 impression
+         2       624   13.3163      2755   58.7921 COMMUN ACM
+......
 ```
 
-## TF (term frequency = measures  how frequently a term occurs in a document. In our case it means in how many times a word appears in the selected journal.)
-**FIRST, we selected LECT NOTES COMPUT SC journal**
+## TF - term frequency 
+ Measures  how frequently a term occurs in a document. In our case it means in how many times a word appears in the selected journal.
 
-* Calculate:
+* Calculate:   
    (1.)  # of times keyword k appears in JOUR   
    (2.) Total # of (all) keywords K in JOUR    
    (3.) Divide  TF(keyword, JOUR) = (1.) / (2.)   
-*
+
+**FIRST, we selected LECT NOTES COMPUT SC journal**
+
+**(1.)**
+* Networks section -> Click on magnifying glass -> [LECT NOTES COMPUT SC
+] --> 102 (the selected journal has ID number 102)
+
+* Partition -> Create identity partition [669  =  Number of journals] 
+* Partition -> Binarize Partition [102]
+* Partition -> Info
+```
+==============================================================================
+7. Binarized C6 [102] (669)
+==============================================================================
+Dimension: 669
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0       668   99.8505       668   99.8505         1
+         1         1    0.1495       669  100.0000       102
+ ----------------------------------------------------------------
+       Sum       669  100.0000
+```
+* Partition -> Constant partiton: 4017 with 1 (as JK_hits 2-Mode Network: Rows=669, Cols=4017)
+* Selcect binarized partiton on 669 vertices as 1st and constant partition on 4017 vertices as 2nd
+* Partitions -> Fuse patitions
+* Partition -> Info
+```
+==============================================================================
+9. Fusion of C7 and C8 (4686)
+==============================================================================
+Dimension: 4686
+The lowest value:  0
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0       668   14.2552       668   14.2552 *****
+         1         1    0.0213       669   14.2766 LECT NOTES COMPUT SC
+         2      4017   85.7234      4686  100.0000 impression
+ ----------------------------------------------------------------
+       Sum      4686  100.0000
+```
+* Select ```JK_hits``` network
+* Select JK network 
+* Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 6. Extracting N5 according to C9 [1-*] (4018)
+==============================================================================
+Number of vertices (n): 4018
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0            227
+Number of lines with value#1              0             83
+----------------------------------------------------------
+Total number of lines                     0            310
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1, Cols=4017
+```
+* Network -> Save ```LECT_NOTES_COMPUT_SC_keywords.net```
+
+* Network -> 2-Mode Networks -> Partition into 2 Modes
+* Network -> Create Vector -> Centrality -> Weighted Degree -> Input
+* Operations -> Vector + Partition -> Extract Subvector [2] _(vector will be used later)_
+
+**(2.)**
+* Select ```LECT_NOTES_COMPUT_SC_keywords.net``` network
+* Network -> Create Partition -> Degree -> Input
+* Network -> Info -> General
+```
+==============================================================================
+12. Input Degree Partition of N6 (4018)
+==============================================================================
+Dimension: 4018
+The lowest value:    0
+The highest value: 310
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3707   92.2598      3707   92.2598 impression
+         1       310    7.7153      4017   99.9751 information
+       310         1    0.0249      4018  100.0000 LECT NOTES COMPUT SC
+ ----------------------------------------------------------------
+       Sum      4018  100.0000
+
+```
+* Vector -> Create Constant Vector [Dimension: 4017, Constant: 310] (4017 is the total number of keywords in JK_hits network, 310 is the number of different keywords in LECT NOTES COMPUT SC journal.)
+* Choose: Weighted Indegree vector (on 4017 vertices) as 1st and  Constant Vector (created in the previous step) as 2nd
+* Vectors -> Divide (First/Second) = TF index
+* Vectors -> Info [+50]
+* (We can change the lebel of the vector: File -> Vector -> Change Label [TF-LECT NOTES COMPUT SC])
+```
+==============================================================================
+4. TF-LECT NOTES COMPUT SC (4017)
+==============================================================================
+Dimension: 4017
+The lowest value:                         0.0000
+The highest value:                        0.1032
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        25                      0.1032   green
+         2         6                      0.0710   information
+         3        52                      0.0677   energy
+         4        10                      0.0645   system
+         5       102                      0.0548   technology
+         6        49                      0.0452   computing
+         7       379                      0.0355   compute
+         8        54                      0.0323   datum
+         9       370                      0.0323   cloud
+        10       112                      0.0290   base
+        11        18                      0.0290   environmental
+        12         8                      0.0290   management
+        13       125                      0.0258   design
+        14       131                      0.0258   efficiency
+        15        60                      0.0226   consumption
+        16       106                      0.0226   performance
+        17        23                      0.0226   sustainability
+        18       353                      0.0226   aware
+        19       155                      0.0226   service
+        20       267                      0.0194   application
+        21       113                      0.0161   resource
+        22       226                      0.0161   analysis
+        23       744                      0.0161   research
+        24       133                      0.0161   science
+        25       621                      0.0129   center
+        26       605                      0.0129   algorithm
+        27        72                      0.0129   smart
+        28       551                      0.0129   efficient
+        29       136                      0.0129   optimization
+        30       263                      0.0129   software
+        31       258                      0.0129   process
+        32       989                      0.0097   provision
+        33       469                      0.0097   conservation
+        34       452                      0.0097   environment
+        35       222                      0.0097   database
+        36       211                      0.0097   platform
+        37       185                      0.0097   business
+        38       181                      0.0097   community
+        39      1422                      0.0097   spatio
+        40      1416                      0.0097   temporal
+        41       702                      0.0097   allocation
+        42       662                      0.0097   awareness
+        43        81                      0.0097   informatics
+        44        74                      0.0097   power
+        45        15                      0.0065   theory
+        46       124                      0.0065   engineering
+        47      1969                      0.0065   cluster
+        48       244                      0.0065   level
+        49       489                      0.0065   source
+        50       121                      0.0065   control
+```
+
+
+* Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [1-*]
+Weighted Input Degree Partition into 2 modes
+
+##  IDF - Inverse Document Frequency
+* Calculate:
+   (1.)  # of JOURNALS   
+   (2.)  # of journals with keyword k in it    
+   (3.)  log of divide (1.) / (2.)   
+
+**(1.)**
+* Network -> Read ```JK_hits.net```
+* Network -> Info -> General  ---> we have 669 journals
+```==============================================================================
+Info on 2-Mode Network 5. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\JK_hits.net [2-Mode] (4686)
+==============================================================================
+Number of vertices (n): 4686
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0          17043
+Number of lines with value#1              0           2848
+----------------------------------------------------------
+Total number of lines                     0          19891
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+```
+
+**(2.) ** 
+* Network -> Create Vector -> Centrality -> Degree -> Input
+* Network -> 2-Mode Networks -> Partition into 2 Modes
+* Partition -> Info
+```
+==============================================================================
+15. 2-Mode partition of N5 (4686)
+==============================================================================
+Dimension: 4686
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       669   14.2766       669   14.2766 *****
+         2      4017   85.7234      4686  100.0000 impression
+ ----------------------------------------------------------------
+       Sum      4686  100.0000
+```
+* Operations -> Vector + Partition -> Extract Subvector [2] 
+* Vector -> Info [+50]
+```
+==============================================================================
+6. Extracting from V5 vertices determined by C15 [2] (4017)
+==============================================================================
+Dimension: 4017
+The lowest value:                         1.0000
+The highest value:                      430.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        25                    430.0000   green
+         2         6                    372.0000   information
+         3        10                    344.0000   system
+         4        52                    264.0000   energy
+         5       102                    257.0000   technology
+         6        49                    225.0000   computing
+         7        18                    201.0000   environmental
+         8         8                    193.0000   management
+         9        54                    157.0000   datum
+        10        96                    153.0000   model
+        11       112                    137.0000   base
+        12       370                    132.0000   cloud
+        13        74                    132.0000   power
+        14       106                    129.0000   performance
+        15        23                    129.0000   sustainability
+        16       379                    126.0000   compute
+        17       331                    116.0000   communication
+        18       131                    113.0000   efficiency
+        19        59                    111.0000   network
+        20       452                    109.0000   environment
+        21       147                    107.0000   sustainable
+        22       113                    102.0000   resource
+        23        60                    101.0000   consumption
+        24       270                    100.0000   use
+        25       263                     91.0000   software
+        26       226                     90.0000   analysis
+        27       144                     89.0000   development
+        28       551                     88.0000   efficient
+        29       621                     86.0000   center
+        30       605                     81.0000   algorithm
+--------------------------------------------------------
+```
+* Vector -> Create Constant Vector [Dimension: 4017, Constant: 669] (4017 is the total number of keywords in JK_hits network,  is the number of journals.)
+* Choose: Constant Vector of number of journals (created in the previous step) and Indegree vector (on 4017 vertices) of number of journals with keywords as 2nd
+* Vectors -> Divide (First/Second) 
+* Vector -> Transform -> Ln  (natural logarithm of the previous vector)
+* (We can change the label of the vector: File -> Vector -> Change Label [IDF-LECT NOTES COMPUT SC])
+* Select TF-LECT NOTES COMPUT SC vectir as 1st and IDF-LECT NOTES COMPUT SC as 2nd
+* Vectors -> Multiply (First*Second) --> we got TF-IDF index
+* Vector -> Save [TF-IDF_LECT NOTES COMPUT.vec]
+* Vector -> Info [50]
+==============================================================================
+10. Product of V4 and V9 (4017)
+==============================================================================
+Dimension: 4017
+The lowest value:                         0.0000
+The highest value:                        0.0630
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        52                      0.0630   energy
+         2       379                      0.0592   compute
+         3       125                      0.0558   design
+         4       102                      0.0525   technology
+         5       370                      0.0524   cloud
+         6      1422                      0.0523   spatio
+         7       133                      0.0512   science
+         8       353                      0.0507   aware
+         9        49                      0.0492   computing
+        10       155                      0.0485   service
+        11      1416                      0.0474   temporal
+        12        54                      0.0468   datum
+        13       112                      0.0460   base
+        14       131                      0.0459   efficiency
+        15        25                      0.0456   green
+        16       267                      0.0445   application
+        17        10                      0.0429   system
+        18       744                      0.0428   research
+        19        60                      0.0427   consumption
+        20         6                      0.0417   information
+        21       181                      0.0398   community
+        22       106                      0.0372   performance
+        23        23                      0.0372   sustainability
+        24       989                      0.0368   provision
+        25         8                      0.0361   management
+        26       211                      0.0350   platform
+        27        18                      0.0349   environmental
+        28        72                      0.0345   smart
+        29       469                      0.0340   conservation
+        30       258                      0.0335   process
+        31       662                      0.0326   awareness
+        32       226                      0.0324   analysis
+        33      2738                      0.0316   evolutionary
+        34       269                      0.0316   app
+        35       222                      0.0311   database
+        36       136                      0.0309   optimization
+        37      1694                      0.0304   petri
+        38      2775                      0.0304   secure
+        39      2451                      0.0304   stochastic
+        40        81                      0.0304   informatics
+        41       113                      0.0303   resource
+        42       185                      0.0294   business
+        43      1697                      0.0286   net
+        44      2329                      0.0286   centre
+        45       605                      0.0272   algorithm
+        46       489                      0.0271   source
+        47       702                      0.0268   allocation
+        48       621                      0.0265   center
+        49       551                      0.0262   efficient
+        50       345                      0.0259   experience
+```
+```
