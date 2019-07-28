@@ -716,6 +716,7 @@ Highest values:
 * Select TF-LECT NOTES COMPUT SC vectir as 1st and IDF-LECT NOTES COMPUT SC as 2nd
 * Vectors -> Multiply (First*Second) --> we got TF-IDF index
 * Vector -> Save [TF-IDF_LECT NOTES COMPUT.vec]
+* Select network o 4017 vertices (keywords), that the labels will be shown when serching the info of vector. (Select 2-Mode network ```LECT NOTES COMPUT_keywords.net``` and partition into 2-Modes. Then: Operations -> Network + Partition -> Extract -> SubNetwork Induced by Union of Selected Clusters [2])
 * Vector -> Info [50]
 ```
 ==============================================================================
@@ -783,8 +784,8 @@ Highest values:
 
 ____________________________________________________________________________________________________
 ## Repeat the above procedure  for finding keywords in for the following journals (JOURNAL - ID Vertex):
-* AND Save the obtained network of TheJournal x keywords  [nJK_journal_NAMEofTheJOURNAL.net]
-* AND Save the vector values to the Excel file [TopJournals_Keywords.xlsx]
+* AND Save the obtained vector of TF-IDF index  [TF-IDF_JOURNAL NAME.vec]
+* AND Save the vector values to the Excel file [TF-IDF_TopJournals_keywords.xlsx]
 
 ### Selected journals:
 * INFORM SYST FRONT [40]
