@@ -324,3 +324,7 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 - Draw -> Network
 * Network -> Save [nKK_LECT_NOTES_COMPUT_SC_rVert_LineIsland30.net]
 
+------------------------------------------------------------------------------------------------   
+# TF-IDF Index (http://tfidf.com/)
+* Files preparation (we will work with networks reduced to (original hits))
+  ```WKwr.net``` and ```WJswr.net```
