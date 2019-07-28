@@ -326,5 +326,120 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 
 ------------------------------------------------------------------------------------------------   
 # TF-IDF Index (http://tfidf.com/)
-* Files preparation (we will work with networks reduced to (original hits))
-  ```WKwr.net``` and ```WJswr.net```
+## Files preparation (we will work with networks reduced to (original hits))
+  ```WK_hits.net``` and ```WJ_hits.net```
+* Network -> Read [WK_hits.net]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 1. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WK_hits.net [2-Mode] (5948)
+==============================================================================
+Number of vertices (n): 5948
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 28895              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=4017
+```
+* Network -> Create Partition -> Degree -> All
+* Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
+```==============================================================================
+1. All Degree Partition of N1 (5948)
+==============================================================================
+Dimension: 5948
+The lowest value:     1
+The highest value: 1226
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      2105   35.3900      2105   35.3900 impression
+         2       610   10.2555      2715   45.6456 LEHNHOFF_S(2016)58:1
+         3       297    4.9933      3012   50.6389 SIERSZEC_K(2014)31:64
+.......
+```
+* Network -> Read [WJ_hits.net]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 2. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WJ_hits.net [2-Mode] (2600)
+==============================================================================
+Number of vertices (n): 2600
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  1983              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=669
+```
+* Network -> Create Partition -> Degree -> All
+* Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
+==============================================================================
+2. All Degree Partition of N2 (2600)
+==============================================================================
+Dimension: 2600
+The lowest value:    1
+The highest value: 544
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      2318   89.1538      2318   89.1538 JENKIN_T(2011)21:17
+         2       145    5.5769      2463   94.7308 DAVIDSON_E(2011):421
+.......
+```
+* JK network (WJ_hits)T x WK_hits = JK (since WK_hits and WJ_hits, as shown above, are ok, we can just read the WJ_hits network prepared before.
+* Network -> Read [JK_hits.net]
+* Network -> Info -> General
+```
+==============================================================================
+Info on 2-Mode Network 2. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WJ_hits.net [2-Mode] (2600)
+==============================================================================
+Number of vertices (n): 2600
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  1983              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1931, Cols=669
+```
+* Network -> Create Partition -> Degree -> All
+* Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
+```
+==============================================================================
+3. All Degree Partition of N2 (2600)
+==============================================================================
+Dimension: 2600
+The lowest value:    1
+The highest value: 544
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      2318   89.1538      2318   89.1538 JENKIN_T(2011)21:17
+```
+
+## TF (term frequency = measures  how frequently a term occurs in a document. In our case it means in how many times a word appears in the selected journal.)
+**FIRST, we selected LECT NOTES COMPUT SC journal**
+
+* Calculate:
+   (1.)  # of times keyword k appears in JOUR   
+   (2.) Total # of (all) keywords K in JOUR    
+   (3.) Divide  TF(keyword, JOUR) = (1.) / (2.)   
+*
