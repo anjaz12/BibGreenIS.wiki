@@ -381,6 +381,7 @@ Number of multiple lines                  0              0
 ```
 * Network -> Create Partition -> Degree -> All
 * Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
+```
 ==============================================================================
 2. All Degree Partition of N2 (2600)
 ==============================================================================
