@@ -323,9 +323,9 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 - Network -> Create New Network -> Transform -> Sort Lines -> Line Values _> Asceding [MAke new network: Yes]
 - Draw -> Network
 * Network -> Save [nKK_LECT_NOTES_COMPUT_SC_rVert_LineIsland30.net]
-
-------------------------------------------------------------------------------------------------   
-# TF-IDF Index (http://tfidf.com/)
+ 
+# TF-IDF Index   
+### TD-IDF = term frequency-inverse document frequency. Basic definition/description could be found at http://tfidf.com/
 ## Files preparation (we will work with networks reduced to (original hits))
   ```WK_hits.net``` and ```WJ_hits.net```
 * Network -> Read [WK_hits.net]
