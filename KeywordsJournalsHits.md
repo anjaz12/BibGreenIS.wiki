@@ -325,14 +325,12 @@ We would like to map keywords inside journal (to get the scope of the journal), 
 * Network -> Save [nKK_LECT_NOTES_COMPUT_SC_rVert_LineIsland30.net]
  
 # TF-IDF Index   
-### TD-IDF = term frequency-inverse document frequency. Basic definition/description could be found at http://tfidf.com/
+TD-IDF = term frequency-inverse document frequency. Basic definition/description could be found at http://tfidf.com/
 ## Files preparation (we will work with networks reduced to (original hits))
   ```WK_hits.net``` and ```WJ_hits.net```
 * Network -> Read [WK_hits.net]
-* Network -> Info -> General
+* Network -> Info -> General   
 ```
-==============================================================================
-Info on 2-Mode Network 1. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WK_hits.net [2-Mode] (5948)
 ==============================================================================
 Number of vertices (n): 5948
 ----------------------------------------------------------
@@ -348,7 +346,8 @@ Number of multiple lines                  0              0
 ```
 * Network -> Create Partition -> Degree -> All
 * Partition -> Info (All-degree partition shows no not-connected nodes. OK. Otherwise, notes with all-degree value 0 should be removed.)
-```==============================================================================
+```
+==============================================================================
 1. All Degree Partition of N1 (5948)
 ==============================================================================
 Dimension: 5948
@@ -367,8 +366,6 @@ Frequency distribution of cluster values:
 * Network -> Read [WJ_hits.net]
 * Network -> Info -> General
 ```
-==============================================================================
-Info on 2-Mode Network 2. C:\Users\anjaz\Documents\Članki\GreenIS_maj2019\Data_WoS_29maj2019\Data_Green_ISandIT_combined\DataCorrected_6junij2019\PajekNetworksNew\Test_IS\Data_withouthModifiedPhrases\AB\NEWWW\Calculated networks\WJ_hits.net [2-Mode] (2600)
 ==============================================================================
 Number of vertices (n): 2600
 ----------------------------------------------------------
