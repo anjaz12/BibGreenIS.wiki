@@ -437,7 +437,7 @@ Frequency distribution of cluster values:
 ```
 
 ## TF - term frequency 
- Measures  how frequently a term occurs in a document. In our case it means in how many times a word appears in the selected journal.
+ Measures how frequently a term occurs in a document. In our case, it means in how many times a word appears in the selected journal.
 
 * Calculate:   
    (1.)  # of times keyword k appears in JOUR   
@@ -719,6 +719,7 @@ Highest values:
 * Vectors -> Multiply (First*Second) --> we got TF-IDF index
 * Vector -> Save [TF-IDF_LECT NOTES COMPUT.vec]
 * Vector -> Info [50]
+```
 ==============================================================================
 10. Product of V4 and V9 (4017)
 ==============================================================================
@@ -781,4 +782,18 @@ Highest values:
         49       551                      0.0262   efficient
         50       345                      0.0259   experience
 ```
-```
+
+____________________________________________________________________________________________________
+## Repeat the above procedure  for finding keywords in for the following journals (JOURNAL - ID Vertex):
+* AND Save the obtained network of TheJournal x keywords  [nJK_journal_NAMEofTheJOURNAL.net]
+* AND Save the vector values to the Excel file [TopJournals_Keywords.xlsx]
+
+### Selected journals:
+* INFORM SYST FRONT [40]
+* FUTURE GENER COMP SY [117]
+* ENVIRON MODELL SOFTW [54]
+* J CLEAN PROD [28]
+* IFIP ADV INF COMM TE [116]
+* SUSTAIN COMPUT-INFOR [89]
+* COMPUTER [111]
+* STUD SYST DECIS CONT [174]
