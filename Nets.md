@@ -37,8 +37,8 @@ WA_hits
 
 ## Transformed networks to 1-mode
 
-* KKc (clean network of Keywords without loops) [Procedure how the network was obtained](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)
-* nKKc (Normalized clean network of Keywords without loops) [Procedure how the network was obtained](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)
+* KKc_hits (clean network of Keywords without loops) [Procedure how the network was obtained](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)
+* nKKc_hits (Normalized clean network of Keywords without loops) [Procedure how the network was obtained](https://github.com/anjaz12/BibGreenIS/wiki/KKnet)
  
 ## Multiplied networks 
  
