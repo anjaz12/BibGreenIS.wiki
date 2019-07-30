@@ -7,6 +7,12 @@
 In the directory we need to provide `WK.net` and `Year.clu`. WK network should be simplified: line values = 1.         
 (!) Be sure that these are **saved without BOM**, **do not have [] characters** (replace them with empty space), and **saved in `.net` and `.clu` formats**.
 
+(!) 
+New files are (without phrases) 
+`WK_hits+.net`    
+`Year_red.clu`
+(!) 
+
 At first look at `How to` part.   
 The commands are stored in the file MakeTimeWK.py. Choose File -- Open -- choose `MakeTimeWK.py`
 
