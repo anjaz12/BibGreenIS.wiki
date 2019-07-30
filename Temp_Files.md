@@ -113,5 +113,22 @@ Frequency distribution of cluster values:
 # New networks -- without phrases 
 
 `WK_hits+.net` from BibGreenIS/Networks_withoutPhrases/Calculated networks/
+```
+==============================================================================
+Info on 2-Mode Network 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\WK_hits+.net [2-Mode] (5948)
+==============================================================================
+Number of vertices (n): 5948
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 28877              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=1931, Cols=4017
+Density [2-Mode] = 0.00372279
+Average Degree = 9.70981843
+```
 `Year+.clu`from BibGreenIS/Networks_withoutPhrases/WoS networks and data/Year.clu
