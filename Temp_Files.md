@@ -110,3 +110,8 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum      **1931**  100.0000
 ```
+# New networks -- without phrases 
+
+`WK_hits+.net` from BibGreenIS/Networks_withoutPhrases/Calculated networks/
+
+`Year+.clu`from BibGreenIS/Networks_withoutPhrases/WoS networks and data/Year.clu
