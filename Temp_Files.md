@@ -132,3 +132,6 @@ Density [2-Mode] = 0.00372279
 Average Degree = 9.70981843
 ```
 `Year+.clu`from BibGreenIS/Networks_withoutPhrases/WoS networks and data/Year.clu
+
+`DC.clu` from  BibGreenIS/Networks_withoutPhrases/WoS networks and data/DC.clu 
+
