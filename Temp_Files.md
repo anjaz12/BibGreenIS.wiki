@@ -132,6 +132,28 @@ Density [2-Mode] = 0.00372279
 Average Degree = 9.70981843
 ```
 `Year+.clu`from BibGreenIS/Networks_withoutPhrases/WoS networks and data/Year.clu
+```
+==============================================================================
+3. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\DC+.clu (332047)
+==============================================================================
+Dimension: 332047
+The lowest value:  0
+The highest value: 3
 
-`DC.clu` from  BibGreenIS/Networks_withoutPhrases/WoS networks and data/DC.clu 
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    320586   96.5484    320586   96.5484         1
+         1      1499    0.4514    322085   96.9998       133
+         2      9530    2.8701    331615   99.8699       222
+         3       432    0.1301    332047  100.0000        36
+ ----------------------------------------------------------------
+       Sum    332047  100.0000
+```
+ 
+`DC.clu` from  BibGreenIS/Networks_withoutPhrases/WoS networks and data/DC.clu    
+
+We got `Year_red.clu`   
+
 
