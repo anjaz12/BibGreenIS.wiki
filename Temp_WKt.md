@@ -8,7 +8,7 @@ In the directory we need to provide `WK.net` and `Year.clu`. WK network should b
 (!) Be sure that these are **saved without BOM**, **do not have [] characters** (replace them with empty space), and **saved in `.net` and `.clu` formats**.
 
 (!) 
-New files are (without phrases) 
+New files are (without phrases)    
 `WK_hits+.net`    
 `Year_red.clu`
 (!) 
