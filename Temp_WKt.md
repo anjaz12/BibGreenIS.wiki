@@ -46,6 +46,18 @@ converted to instantaneous TN:  Thu Jul 18 12:22:27 2019
 time used:  0:00:03.652695
 >>> 
 ```
+New processing: 
+```
+== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\MakeTimeWK.py ==
+started:  Tue Jul 30 23:01:29 2019 
+
+
+converted to cumulative TN:  Tue Jul 30 23:01:40 2019 
+time used:  0:00:11.584511
+
+converted to instantaneous TN:  Tue Jul 30 23:01:53 2019 
+time used:  0:00:12.851014
+```
 We got files `WKins.json` and `WKcum.json`
 
 # Analysis of WKins and WKcum 
